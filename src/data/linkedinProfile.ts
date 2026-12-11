@@ -47,7 +47,8 @@ export const credentials: Credential[] = [
       en: "North Carolina State Board of Education",
       es: "Junta Estatal de Educación de Carolina del Norte",
     },
-    period: "2002",
+    // Held for the 2002 – 2003 school year at Randolph County Schools.
+    period: "2002 · Randolph County Schools 2002 – 2003",
     kind: "license",
   },
 ];

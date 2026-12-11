@@ -29,7 +29,7 @@ export default function StructuredData() {
             ? "Online English bootcamps founded by Christopher Rodríguez in San Cristóbal, Venezuela, taught through Google Meet for every level from A1 to C2."
             : "Bootcamps de inglés en línea fundados por Christopher Rodríguez en San Cristóbal, Venezuela, impartidos por Google Meet para todos los niveles de A1 a C2.",
         url: languageUrls[lang],
-        foundingDate: "2017",
+        foundingDate: "2010",
         founder: { "@id": PERSON_ID },
         areaServed: "Online",
         knowsLanguage: ["en", "es"],

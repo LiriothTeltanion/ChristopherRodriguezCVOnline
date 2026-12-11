@@ -64,7 +64,7 @@ export const translations = {
         "His professional journey includes teaching in primary schools, secondary education, university programs, adult education, online learning environments, and professional training contexts.",
         "He has worked with learners and educational institutions connected to Venezuela, Colombia, and the United States.",
         "Christopher currently teaches English online at IMMERSION, an American online English school associated with New York. He also remains active at Universidad Nacional Experimental del Táchira through its Continuing Education Division, where he works with adult learners in Level 4 English.",
-        "Alongside his institutional teaching roles, he continues leading Survival English, the educational venture he founded in 2017. Through Survival English, he creates practical language programs, intensive bootcamps, and specialized training connected to Business English, logistics, shipping and receiving, workplace communication, and real professional situations.",
+        "Alongside his institutional teaching roles, he continues leading Survival English, the educational venture he founded around 2010. Through Survival English, he creates practical language programs, intensive bootcamps, and specialized training connected to Business English, logistics, shipping and receiving, workplace communication, and real professional situations.",
         "Christopher holds a Bachelor of Arts in Education with a specialization in English from Universidad de Los Andes. His professional background also includes ESL teaching licensure issued through the North Carolina Board of Education.",
         "Earlier in his career, he taught English as a Second Language in elementary schools within Randolph County Schools in North Carolina. He has also worked in online education in Colombia, secondary education at Colegio Calasanz, and English for Business and International Trade at FESC.",
         "His teaching philosophy emphasizes communication, immersion, participation, practical application, individualized guidance, and student confidence.",
@@ -74,7 +74,7 @@ export const translations = {
         "Christopher Rodríguez is an English educator and ESL specialist with 28 years of experience. He currently teaches through IMMERSION and UNET while leading Survival English, his independent professional English training venture.",
       mediumBio: [
         "Christopher Rodríguez is an English educator, ESL specialist, curriculum designer, and published author with 28 years of professional experience.",
-        "He currently teaches English online at IMMERSION, works with adult learners through the Continuing Education Division of UNET, and continues developing practical and professionally oriented programs through Survival English, the educational venture he founded in 2017.",
+        "He currently teaches English online at IMMERSION, works with adult learners through the Continuing Education Division of UNET, and continues developing practical and professionally oriented programs through Survival English, the educational venture he founded around 2010.",
         "His experience includes primary, secondary, university, adult, corporate, and online education across Venezuela, Colombia, and the United States.",
       ],
       publicationsTitle: "Published Works",
@@ -133,7 +133,7 @@ export const translations = {
         },
         colombia: {
           name: "Colombia",
-          items: ["Active English", "FESC"],
+          items: ["Active English", "FESC, Cúcuta (2005)", "Several English academies"],
         },
         unitedStates: {
           name: "United States",
@@ -386,7 +386,7 @@ export const translations = {
         "Su trayectoria profesional incluye educación primaria, secundaria, universitaria, formación de adultos, entornos de aprendizaje en línea y programas de capacitación profesional.",
         "Ha trabajado con estudiantes e instituciones educativas vinculadas a Venezuela, Colombia y Estados Unidos.",
         "Actualmente enseña inglés en línea en IMMERSION, una escuela estadounidense de inglés en línea asociada con Nueva York. También continúa activo en la Universidad Nacional Experimental del Táchira mediante su Decanato de Formación Permanente, donde trabaja con estudiantes adultos de Inglés Nivel 4.",
-        "Junto con sus funciones institucionales, continúa dirigiendo Survival English, el emprendimiento educativo que fundó en 2017. Mediante Survival English, crea programas prácticos de idiomas, bootcamps intensivos y formación especializada relacionada con inglés empresarial, logística, envíos y recepción, comunicación laboral y situaciones profesionales reales.",
+        "Junto con sus funciones institucionales, continúa dirigiendo Survival English, el emprendimiento educativo que fundó hacia 2010. Mediante Survival English, crea programas prácticos de idiomas, bootcamps intensivos y formación especializada relacionada con inglés empresarial, logística, envíos y recepción, comunicación laboral y situaciones profesionales reales.",
         "Christopher es Licenciado en Educación con especialización en Inglés por la Universidad de Los Andes. Su trayectoria profesional también incluye una licencia para la enseñanza de ESL emitida por el Consejo de Educación de Carolina del Norte.",
         "Durante una etapa anterior de su carrera, enseñó inglés como segunda lengua en escuelas primarias pertenecientes a Randolph County Schools, en Carolina del Norte. También ha trabajado en educación virtual en Colombia, educación secundaria en el Colegio Calasanz e inglés para Negocios y Comercio Internacional en FESC.",
         "Su filosofía docente enfatiza la comunicación, la inmersión, la participación, la aplicación práctica, la orientación individualizada y la confianza del estudiante.",
@@ -396,7 +396,7 @@ export const translations = {
         "Christopher Rodríguez es educador de inglés y especialista en ESL con 28 años de experiencia. Actualmente enseña mediante IMMERSION y la UNET mientras dirige Survival English, su emprendimiento independiente de capacitación profesional en inglés.",
       mediumBio: [
         "Christopher Rodríguez es educador de inglés, especialista en ESL, diseñador curricular y autor publicado, con 28 años de experiencia profesional.",
-        "Actualmente enseña inglés en línea en IMMERSION, trabaja con estudiantes adultos mediante el Decanato de Formación Permanente de la UNET y continúa desarrollando programas prácticos orientados al entorno profesional a través de Survival English, el emprendimiento educativo que fundó en 2017.",
+        "Actualmente enseña inglés en línea en IMMERSION, trabaja con estudiantes adultos mediante el Decanato de Formación Permanente de la UNET y continúa desarrollando programas prácticos orientados al entorno profesional a través de Survival English, el emprendimiento educativo que fundó hacia 2010.",
         "Su experiencia abarca educación primaria, secundaria, universitaria, de adultos, corporativa y virtual en Venezuela, Colombia y Estados Unidos.",
       ],
       publicationsTitle: "Obras Publicadas",
@@ -458,7 +458,7 @@ export const translations = {
         },
         colombia: {
           name: "Colombia",
-          items: ["Active English", "FESC"],
+          items: ["Active English", "FESC, Cúcuta (2005)", "Varias academias de inglés"],
         },
         unitedStates: {
           name: "Estados Unidos",

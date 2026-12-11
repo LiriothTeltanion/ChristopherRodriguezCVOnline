@@ -23,7 +23,7 @@ export const portfolioCases: PortfolioCase[] = [
   {
     id: "survival-english",
     image: "online-class",
-    period: { en: "2017 – present", es: "2017 – actualidad" },
+    period: { en: "Since 2010", es: "Desde 2010" },
     place: { en: "San Cristóbal, Venezuela · online", es: "San Cristóbal, Venezuela · en línea" },
     title: { en: "Survival English Bootcamps", es: "Survival English Bootcamps" },
     role: { en: "Founder and English coach", es: "Fundador y coach de inglés" },
@@ -60,8 +60,8 @@ export const portfolioCases: PortfolioCase[] = [
       es: "Instructor de inglés como segundo idioma",
     },
     summary: {
-      en: "A full year teaching English as a Second Language for Randolph County Schools, licensed by the North Carolina State Board of Education.",
-      es: "Un año completo enseñando inglés como segundo idioma para Randolph County Schools, con licencia de la Junta Estatal de Educación de Carolina del Norte.",
+      en: "A full year teaching English as a Second Language in four elementary schools of Randolph County Schools, as an ESL teacher certified by the North Carolina State Board of Education.",
+      es: "Un año completo enseñando inglés como segundo idioma en cuatro escuelas primarias de Randolph County Schools, como profesor de ESL certificado por la Junta Estatal de Educación de Carolina del Norte.",
     },
     highlights: [
       {
@@ -69,8 +69,8 @@ export const portfolioCases: PortfolioCase[] = [
         es: "Escuelas primarias Archdale, Trindale, Hopewell y John Laurence",
       },
       {
-        en: "ESL K‑12 teaching license issued in 2002",
-        es: "Licencia docente ESL K‑12 expedida en 2002",
+        en: "ESL K‑12 teaching license issued in 2002 for this school year",
+        es: "Licencia docente ESL K‑12 expedida en 2002 para este curso escolar",
       },
     ],
   },
@@ -111,12 +111,16 @@ export const portfolioCases: PortfolioCase[] = [
     },
     highlights: [
       {
-        en: "UNET: ESP for the Social Sciences department and Continuing Education courses",
-        es: "UNET: inglés con fines específicos para el Departamento de Sociales y cursos de Formación Permanente",
+        en: "UNET, since 2022: Adult Level 4 in the Continuing Education Division",
+        es: "UNET, desde 2022: Nivel 4 de adultos en el Decanato de Formación Permanente",
       },
       {
-        en: "FESC, Cúcuta: English for business careers (2015)",
-        es: "FESC, Cúcuta: inglés para las carreras de negocios (2015)",
+        en: "UNET, earlier stage (1992 – 2006): ESP for the Social Sciences department",
+        es: "UNET, etapa anterior (1992 – 2006): inglés con fines específicos para el Departamento de Sociales",
+      },
+      {
+        en: "Colombia: several English academies, then FESC in Cúcuta as a university professor (2005)",
+        es: "Colombia: varias academias de inglés y luego la FESC de Cúcuta como profesor universitario (2005)",
       },
     ],
   },

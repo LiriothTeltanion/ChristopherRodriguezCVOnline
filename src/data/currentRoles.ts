@@ -5,7 +5,7 @@ import survivalEnglishLogo from "../assets/survival-english-logo.jpg";
 /**
  * The three roles Christopher currently, simultaneously holds. displayOrder
  * is manually controlled (NOT derived from startDate) so Survival English's
- * 2017 start date never sorts it above IMMERSION's 2026 start date — see
+ * 2010 start date never sorts it above IMMERSION's 2026 start date — see
  * spec section 12.
  */
 export const currentRoles: ProfessionalRole[] = [
@@ -64,8 +64,10 @@ export const currentRoles: ProfessionalRole[] = [
     verification: ["userConfirmed", "cvReported"],
   },
   {
-    // Pending: Christopher has not yet confirmed whether this role is still
-    // current (LinkedIn lists 1992 – 2006). Keep it as is until he does.
+    // Confirmed by Christopher on 2026-12-11: teaching at UNET since 2022,
+    // currently Adult Level 4 in the Continuing Education Division. The
+    // 1992 – 2006 period on LinkedIn is an earlier stage, shown only as
+    // previous experience.
     id: "unet",
     role: {
       en: "English Teacher, Continuing Education Division",
@@ -82,9 +84,10 @@ export const currentRoles: ProfessionalRole[] = [
       es: "Formación Universitaria Continua",
     },
     dates: {
-      en: "Present",
-      es: "Actualidad",
+      en: "2022 – Present · Adult Level 4",
+      es: "2022 – Actualidad · Nivel 4 de adultos",
     },
+    startDate: "2022",
     endDate: null,
     current: true,
     founder: false,
@@ -94,8 +97,8 @@ export const currentRoles: ProfessionalRole[] = [
       es: "Christopher imparte actualmente Inglés Nivel 4 a estudiantes adultos a través del Decanato de Formación Permanente de la UNET.",
     },
     fullDescription: {
-      en: "Christopher continues his university teaching activity through the Continuing Education Division of Universidad Nacional Experimental del Táchira. He facilitates Level 4 English instruction for adult learners and applies communicative competence frameworks to encourage participation, interaction, practical language use, and greater speaking confidence. His approach combines structured learning objectives with activities that help students use English actively rather than limiting instruction to memorization or passive grammar study.",
-      es: "Christopher continúa su actividad docente universitaria a través del Decanato de Formación Permanente de la Universidad Nacional Experimental del Táchira. Imparte Inglés Nivel 4 a estudiantes adultos y aplica enfoques de competencia comunicativa para promover la participación, la interacción, el uso práctico del idioma y una mayor confianza al hablar. Su enfoque combina objetivos de aprendizaje estructurados con actividades que ayudan a los estudiantes a utilizar el inglés activamente, en lugar de limitar la enseñanza a la memorización o al estudio pasivo de la gramática.",
+      en: "Christopher continues his university teaching activity through the Continuing Education Division of Universidad Nacional Experimental del Táchira. Since 2022 he has taught Level 4 English to adult learners, applying communicative competence frameworks to encourage participation, interaction, practical language use, and greater speaking confidence. This continues an earlier stage at UNET (1992 – 2006). His approach combines structured learning objectives with activities that help students use English actively rather than limiting instruction to memorization or passive grammar study.",
+      es: "Christopher continúa su actividad docente universitaria a través del Decanato de Formación Permanente de la Universidad Nacional Experimental del Táchira. Desde 2022 imparte Inglés Nivel 4 a estudiantes adultos y aplica enfoques de competencia comunicativa para promover la participación, la interacción, el uso práctico del idioma y una mayor confianza al hablar. Retoma así una etapa anterior en la UNET (1992 – 2006). Su enfoque combina objetivos de aprendizaje estructurados con actividades que ayudan a los estudiantes a utilizar el inglés activamente, en lugar de limitar la enseñanza a la memorización o al estudio pasivo de la gramática.",
     },
     achievement: {
       en: "Reported approximately 20% growth in student participation through the implementation of communicative teaching strategies.",
@@ -111,7 +114,7 @@ export const currentRoles: ProfessionalRole[] = [
       { en: "Continuing education", es: "Formación continua" },
       { en: "Learner-centered activities", es: "Actividades centradas en el estudiante" },
     ],
-    verification: ["userConfirmed", "cvReported", "verificationRecommended"],
+    verification: ["userConfirmed", "cvReported"],
   },
   {
     id: "survival-english",
@@ -134,17 +137,18 @@ export const currentRoles: ProfessionalRole[] = [
       es: "Capacitación Profesional · Educación Independiente",
     },
     dates: {
-      en: "2017 – Present",
-      es: "2017 – Actualidad",
+      en: "Since 2010",
+      es: "Desde 2010",
     },
-    startDate: "2017",
+    // About 2010, confirmed by Christopher on 2026-12-11 (no month given).
+    startDate: "2010",
     endDate: null,
     current: true,
     founder: true,
     displayOrder: 3,
     shortDescription: {
-      en: "Christopher founded Survival English in 2017 and continues actively developing and teaching its practical English programs.",
-      es: "Christopher fundó Survival English en 2017 y continúa desarrollando e impartiendo activamente sus programas de inglés práctico.",
+      en: "Christopher founded Survival English around 2010 and continues actively developing and teaching its practical English programs.",
+      es: "Christopher fundó Survival English hacia 2010 y continúa desarrollando e impartiendo activamente sus programas de inglés práctico.",
     },
     fullDescription: {
       en: "Survival English is Christopher's independent educational venture, created to make English learning practical, focused, and relevant to real professional and everyday situations. Through this initiative, he develops and teaches specialized English programs for professionals, adult learners, and individuals who need language skills connected to their work or personal objectives. The project reflects his experience in curriculum design, intensive learning formats, English for Specific Purposes, Business English, logistics, shipping and receiving, workplace communication, and practical language development. Christopher remains active as both the founder and instructor of Survival English.",
