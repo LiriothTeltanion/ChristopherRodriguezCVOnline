@@ -230,6 +230,43 @@ export const translations = {
           line: "English connected to real situations: work, study, travel and everyday conversation.",
         },
       },
+      depth: {
+        audience: {
+          eyebrow: "Who it is for",
+          title: "English for the life you are building",
+          intro:
+            "Christopher's bootcamps are written for real people with real goals: a new job, a new country, a better position or a trip that matters.",
+        },
+        method: {
+          eyebrow: "How the lessons work",
+          title: "A clear method, from first assessment to fluent conversation",
+          intro:
+            "Every program follows the same six-step approach, so learners always know where they are and what comes next.",
+          levelsTitle: "Every level, A1 to C2",
+          levelsNote: "Levels follow the Common European Framework of Reference (CEFR).",
+        },
+        credentials: {
+          eyebrow: "Credentials",
+          title: "Trained, licensed and bilingual",
+          intro:
+            "A university degree in education, a North Carolina teaching license and decades of work in two languages stand behind every lesson.",
+          degree: "University degree",
+          license: "Teaching license",
+          languagesTitle: "Languages",
+          beyondTitle: "Beyond the classroom",
+          ncSchoolsTitle: "North Carolina elementary schools where he taught ESL",
+          followersLabel: "followers on LinkedIn",
+          connectionsLabel: "professional connections",
+          reviewedOn: "As shown on his LinkedIn profile on",
+        },
+        faq: {
+          eyebrow: "Questions",
+          title: "Frequently asked questions",
+          intro: "Short answers to what new students usually ask before their first class.",
+          moreTitle: "Still have a question?",
+          moreText: "Christopher answers personally on WhatsApp, by email and on LinkedIn.",
+        },
+      },
       startLearning: {
         eyebrow: "Start learning",
         title: "Ready to speak English with confidence?",
@@ -499,6 +536,44 @@ export const translations = {
         papers: {
           eyebrow: "Clases con propósito",
           line: "Inglés conectado con situaciones reales: trabajo, estudios, viajes y conversación cotidiana.",
+        },
+      },
+      depth: {
+        audience: {
+          eyebrow: "Para quién es",
+          title: "Inglés para la vida que estás construyendo",
+          intro:
+            "Los bootcamps de Christopher están pensados para personas reales con metas reales: un nuevo trabajo, un nuevo país, un mejor puesto o un viaje importante.",
+        },
+        method: {
+          eyebrow: "Cómo son las clases",
+          title: "Un método claro, de la primera evaluación a la conversación fluida",
+          intro:
+            "Todos los programas siguen el mismo enfoque de seis pasos, para que cada estudiante sepa siempre dónde está y qué viene después.",
+          levelsTitle: "Todos los niveles, de A1 a C2",
+          levelsNote: "Los niveles siguen el Marco Común Europeo de Referencia (MCER).",
+        },
+        credentials: {
+          eyebrow: "Credenciales",
+          title: "Formado, certificado y bilingüe",
+          intro:
+            "Un título universitario en educación, una licencia docente de Carolina del Norte y décadas de trabajo en dos idiomas respaldan cada clase.",
+          degree: "Título universitario",
+          license: "Licencia docente",
+          languagesTitle: "Idiomas",
+          beyondTitle: "Más allá del aula",
+          ncSchoolsTitle: "Escuelas primarias de Carolina del Norte donde enseñó ESL",
+          followersLabel: "seguidores en LinkedIn",
+          connectionsLabel: "contactos profesionales",
+          reviewedOn: "Según su perfil de LinkedIn al",
+        },
+        faq: {
+          eyebrow: "Preguntas",
+          title: "Preguntas frecuentes",
+          intro:
+            "Respuestas breves a lo que suelen preguntar los nuevos estudiantes antes de su primera clase.",
+          moreTitle: "¿Te queda alguna duda?",
+          moreText: "Christopher responde personalmente por WhatsApp, por correo y en LinkedIn.",
         },
       },
       startLearning: {

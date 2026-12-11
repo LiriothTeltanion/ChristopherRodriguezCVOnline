@@ -16,6 +16,10 @@ import StatsSection from "./components/StatsSection";
 import ContactSection from "./components/ContactSection";
 import StartLearningSection from "./components/StartLearningSection";
 import { PhotoBand } from "./components/PhotoBand";
+import AudienceSection from "./components/AudienceSection";
+import MethodSection from "./components/MethodSection";
+import CredentialsSection from "./components/CredentialsSection";
+import FaqSection from "./components/FaqSection";
 import Footer from "./components/Footer";
 
 function DocumentMeta() {
@@ -62,6 +66,8 @@ function AppShell() {
         <AboutSection />
         <PhotoBand image="library" eyebrow={bands.library.eyebrow} line={bands.library.line} />
         <CurrentTeachingSection />
+        <AudienceSection />
+        <MethodSection />
         <StartLearningSection />
         <ProfessionalEcosystem />
         <ExperienceTimeline />
@@ -72,11 +78,13 @@ function AppShell() {
           align="end"
         />
         <InternationalExperience />
+        <CredentialsSection />
         <SurvivalEnglishSection />
         <ServicesSection />
         <PhotoBand image="papers" eyebrow={bands.papers.eyebrow} line={bands.papers.line} />
         <TeachingPhilosophy />
         <StatsSection />
+        <FaqSection />
         <ContactSection />
       </main>
       <Footer />

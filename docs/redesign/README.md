@@ -45,3 +45,14 @@ Captures in `round-2/` compare the live round-1 site (left) with the premium ver
 - **Fix:** the LinkedIn link pointed to a profile URL that no longer exists; it now uses the current one.
 
 All photographs are AI-generated illustrations of places and objects. None of them depicts Christopher or any other real person. Program details live in `src/data/programs.ts` and photos in `src/data/editorialImages.ts`, so both are easy to update.
+
+## Round 3 · deeper landing from LinkedIn (2026-12-11)
+
+Four new sections built from what Christopher publishes on his LinkedIn profile and posts, reviewed on 2026-12-11:
+
+- **Who it is for:** professionals, hospitality and customer service, baristas, newcomers starting from zero and travelers.
+- **How the lessons work:** his six-step method (diagnostic, personalized plan, grammar through conversation, speaking and listening, role-plays, feedback) and the A1–C2 level ladder.
+- **Credentials:** Bachelor's Degree in Education (Universidad de Los Andes, 1992–1997), North Carolina ESL K‑12 license (2002), the four Randolph County elementary schools, languages and his work beyond the classroom, plus a LinkedIn block with rounded follower and connection counts and the review date.
+- **Frequently asked questions:** native `<details>` elements, keyboard and screen-reader friendly with no script.
+
+All of this lives in `src/data/linkedinProfile.ts`: update the text in both languages and `linkedinLastReviewed` when the profile changes. Two new illustrations (café study table, credentials flat-lay) follow the same rule as before: no people.
