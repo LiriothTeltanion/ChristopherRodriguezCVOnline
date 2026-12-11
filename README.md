@@ -6,13 +6,12 @@ Bilingual (English/Spanish) professional portfolio for **Christopher Rodríguez*
 
 ## Client project at a glance
 
-| | |
-|---|---|
-| **Client need** | One professional site that presents an English educator's three concurrent teaching roles, international experience and services to students and institutions in English and Spanish. |
-| **What I delivered** | Design and build of a bilingual single-page portfolio with light/dark themes, an accent-colour picker, keyboard and screen-reader support, a claim-verification layer for every figure, and GitHub Pages delivery. |
-| **Built with** | React 19, TypeScript, Vite, Tailwind CSS 4, Framer Motion, ESLint and Prettier. |
-| **Content ownership** | Biography, roles and images belong to Christopher Rodríguez; the site code is my work. |
-
+|                       |                                                                                                                                                                                                                    |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Client need**       | One professional site that presents an English educator's three concurrent teaching roles, international experience and services to students and institutions in English and Spanish.                              |
+| **What I delivered**  | Design and build of a bilingual single-page portfolio with light/dark themes, an accent-colour picker, keyboard and screen-reader support, a claim-verification layer for every figure, and GitHub Pages delivery. |
+| **Built with**        | React 19, TypeScript, Vite, Tailwind CSS 4, Framer Motion, ESLint and Prettier.                                                                                                                                    |
+| **Content ownership** | Biography, roles and images belong to Christopher Rodríguez; the site code is my work.                                                                                                                             |
 
 ## Current professional status
 
@@ -33,9 +32,9 @@ The visuals below are generated from the real application with public portfolio 
   <img src="./public/images/portfolio-tour.svg" width="100%" alt="Three-scene tour of Christopher Rodríguez's real bilingual portfolio: English desktop hero, current teaching roles and Spanish mobile layout" />
 </picture>
 
-| Desktop interface                                                                                                                     | Spanish mobile interface                                                                                                              |
-| ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| <img src="./public/images/portfolio-desktop.jpg" alt="Christopher Rodríguez portfolio English desktop hero in the dark teal theme" /> | <img src="./public/images/portfolio-mobile.jpg" alt="Christopher Rodríguez portfolio Spanish mobile hero with responsive controls" /> |
+| Desktop interface                                                                                                                                             | Spanish mobile interface                                                                                                              |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| <img src="./public/images/portfolio-desktop.jpg" alt="Christopher Rodríguez portfolio English desktop hero with the photographic Liberty classroom design" /> | <img src="./public/images/portfolio-mobile.jpg" alt="Christopher Rodríguez portfolio Spanish mobile hero with responsive controls" /> |
 
 [Open the current-teaching capture](./public/images/portfolio-current-teaching.jpg) · [Open the 1280 × 640 social card](./public/images/christopher-portfolio-social-preview.png)
 
@@ -43,7 +42,7 @@ The visuals below are generated from the real application with public portfolio 
 
 - **Portfolio in one page**: hero, about, currently-teaching (3 active roles), professional ecosystem diagram, experience timeline (current vs. previous), international experience, Survival English deep-dive, services, teaching philosophy, stats, contact.
 - **Bilingual (EN/ES)**: every user-facing string has an English and Spanish version. Language is auto-detected from the browser on first visit, persisted in `localStorage`, and switches instantly with no page reload. Screen readers are notified of language changes via an `aria-live` region.
-- **Light/dark theme + accent color picker**: light/dark respects `prefers-color-scheme` on first visit. Independently, an accent color picker (teal default / golden / blue) in the header lets visitors swap the whole site's accent palette; both preferences persist in `localStorage`. See `src/hooks/useTheme.ts` and `src/hooks/useColorTheme.ts`.
+- **Light/dark theme + accent color picker**: light/dark respects `prefers-color-scheme` on first visit. Independently, an accent color picker (Liberty navy default / golden / blue) in the header lets visitors swap the whole site's accent palette; both preferences persist in `localStorage`. See `src/hooks/useTheme.ts` and `src/hooks/useColorTheme.ts`.
 - **Country flags**: small inline SVG flags (`src/components/icons/FlagIcons.tsx`) mark each role/timeline entry's country and the International Experience cards. Rendered as SVG rather than Unicode flag emoji because Windows (Segoe UI Emoji) shows flag emoji as plain two-letter codes instead of flags.
 - **Content integrity system**: every claim carries a `verification` / `sourceStatus` tag (`userConfirmed`, `cvReported`, `institutionWebsite`, `verificationRecommended`). The `SHOW_UNVERIFIED_METRICS` flag in [`src/data/metrics.ts`](src/data/metrics.ts) keeps any future unverified statistic out of the headline stat counters without deleting the underlying data.
 - **IMMERSION safety guardrails**: the school's public institutional description is rendered in a clearly labeled, collapsible "About IMMERSION" block with a mandatory attribution note directly beneath it (not hidden in a tooltip), making clear it describes the school's general offering, not Christopher's personal duties.
