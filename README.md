@@ -72,16 +72,16 @@ The dev server runs at `http://localhost:5173`.
 
 ## Available scripts
 
-| Command                   | Description                                                      |
-| ------------------------- | ---------------------------------------------------------------- |
-| `npm run dev`             | Start the Vite dev server                                        |
-| `npm run build`           | Type-check (`tsc -b`) and build the production bundle to `dist/` |
-| `npm run preview`         | Preview the production build locally                             |
-| `npm run lint`            | Run ESLint over the whole project                                |
-| `npm run typecheck`       | Run the TypeScript project build without emitting app assets     |
-| `npm test`                | Verify public URLs, JSON-LD, manifest and visual asset contracts |
-| `npm run capture:visuals` | Rebuild real desktop/mobile captures and social visuals          |
-| `npm run format`          | Format the codebase with Prettier                                |
+| Command                   | Description                                                                                           |
+| ------------------------- | ----------------------------------------------------------------------------------------------------- |
+| `npm run dev`             | Start the Vite dev server                                                                             |
+| `npm run build`           | Type-check (`tsc -b`) and build the production bundle to `dist/`                                      |
+| `npm run preview`         | Preview the production build locally                                                                  |
+| `npm run lint`            | Run ESLint over the whole project                                                                     |
+| `npm run typecheck`       | Run the TypeScript project build without emitting app assets                                          |
+| `npm test`                | Verify public URLs, JSON-LD, manifest and visual asset contracts, then the EN/ES content parity tests |
+| `npm run capture:visuals` | Rebuild real desktop/mobile captures and social visuals                                               |
+| `npm run format`          | Format the codebase with Prettier                                                                     |
 
 ## Project structure
 
