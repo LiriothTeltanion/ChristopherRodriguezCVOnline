@@ -1,34 +1,58 @@
-import { motion } from "framer-motion";
+import { useRef } from "react";
+import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
 import { ArrowRight, MapPin, MessageCircle } from "lucide-react";
 import { useApp } from "../context/AppContext";
 import { profile } from "../data/profile";
+import { EditorialImage } from "./EditorialImage";
 import { HeroVisual } from "./HeroVisual";
 import { UsaFlagIcon } from "./icons/FlagIcons";
 
 const fadeUp = {
-  hidden: { opacity: 0, y: 16 },
+  hidden: { opacity: 0, y: 18 },
   visible: (delay = 0) => ({
     opacity: 1,
     y: 0,
-    transition: { duration: 0.5, delay, ease: "easeOut" as const },
+    transition: { duration: 0.7, delay, ease: [0.22, 1, 0.36, 1] as const },
   }),
 };
 
 export default function Hero() {
   const { t, lang } = useApp();
+  const ref = useRef<HTMLElement>(null);
+  const reduceMotion = useReducedMotion();
+  const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
+  const photoY = useTransform(scrollYProgress, [0, 1], ["0%", "18%"]);
+  const photoScale = useTransform(scrollYProgress, [0, 1], [1.06, 1.14]);
+
   const whatsappHref = `${profile.contact.whatsappUrl}?text=${encodeURIComponent(t.hero.whatsappMessage)}`;
   const [leadParagraph, ...otherParagraphs] = t.hero.description;
 
   return (
     <section
+      ref={ref}
       id="hero"
-      className="section hero-backdrop relative overflow-hidden pt-12 pb-20 sm:pt-16 lg:pt-20 lg:pb-28"
+      className="hero-photo section relative isolate overflow-hidden pt-14 pb-24 sm:pt-20 lg:pt-24 lg:pb-32"
       aria-label={t.nav.about}
     >
-      {/* Quiet stripe texture on the right edge, purely decorative. */}
+      {/* Editorial flag photograph with a slow parallax drift. */}
+      <motion.div
+        aria-hidden="true"
+        className="absolute inset-0 -z-20"
+        style={reduceMotion ? undefined : { y: photoY, scale: photoScale }}
+      >
+        <EditorialImage
+          id="hero-flag"
+          decorative
+          priority
+          sizes="100vw"
+          className="h-full w-full object-cover object-[30%_center]"
+        />
+      </motion.div>
+      {/* Navy veil keeps the text readable on any part of the photo. */}
+      <div aria-hidden="true" className="hero-veil absolute inset-0 -z-10" />
       <div
         aria-hidden="true"
-        className="stripes-soft pointer-events-none absolute inset-y-0 right-0 hidden w-[38%] opacity-60 [mask-image:linear-gradient(90deg,transparent,black_40%)] lg:block"
+        className="absolute inset-x-0 bottom-0 -z-10 h-1.5 bg-[linear-gradient(90deg,var(--flag-navy)_0_34%,var(--flag-white)_34%_36%,var(--flag-red)_36%_100%)]"
       />
 
       <div className="container-page relative grid items-center gap-14 lg:grid-cols-[1.08fr_0.92fr] lg:gap-10">
@@ -38,7 +62,7 @@ export default function Hero() {
             animate="visible"
             custom={0}
             variants={fadeUp}
-            className="tag mb-6 w-fit gap-2 bg-[var(--bg-elevated)] py-1.5 pr-3.5 pl-2.5 font-semibold text-[var(--text)]"
+            className="mb-6 inline-flex w-fit items-center gap-2 rounded-full border border-white/25 bg-white/10 py-1.5 pr-3.5 pl-2.5 text-sm font-semibold text-white backdrop-blur-md"
           >
             <UsaFlagIcon size={18} className="rounded-[2px]" aria-hidden="true" />
             {t.hero.eyebrow}
@@ -47,9 +71,9 @@ export default function Hero() {
           <motion.h1
             initial="hidden"
             animate="visible"
-            custom={0.05}
+            custom={0.06}
             variants={fadeUp}
-            className="max-w-[15ch] text-[2.6rem] leading-[1.04] font-semibold text-[var(--text)] sm:text-6xl lg:text-[4.2rem]"
+            className="max-w-[15ch] text-[2.7rem] leading-[1.03] font-semibold text-white sm:text-6xl lg:text-[4.4rem]"
           >
             {t.hero.headline}
           </motion.h1>
@@ -57,9 +81,9 @@ export default function Hero() {
           <motion.p
             initial="hidden"
             animate="visible"
-            custom={0.12}
+            custom={0.14}
             variants={fadeUp}
-            className="gradient-text mt-5 max-w-2xl text-xl font-semibold sm:text-2xl"
+            className="mt-5 max-w-2xl font-display text-xl font-semibold text-[var(--highlight-on-ink)] italic sm:text-2xl"
           >
             {t.hero.headlineAlt}
           </motion.p>
@@ -67,9 +91,9 @@ export default function Hero() {
           <motion.p
             initial="hidden"
             animate="visible"
-            custom={0.18}
+            custom={0.2}
             variants={fadeUp}
-            className="mt-6 max-w-2xl text-lg leading-relaxed text-[var(--text)]"
+            className="mt-6 max-w-2xl text-lg leading-relaxed text-white/90"
           >
             {leadParagraph}
           </motion.p>
@@ -78,9 +102,9 @@ export default function Hero() {
               key={index}
               initial="hidden"
               animate="visible"
-              custom={0.24 + index * 0.06}
+              custom={0.26 + index * 0.06}
               variants={fadeUp}
-              className="mt-4 max-w-2xl leading-relaxed text-[var(--text-muted)]"
+              className="mt-4 max-w-2xl leading-relaxed text-white/75"
             >
               {paragraph}
             </motion.p>
@@ -89,23 +113,23 @@ export default function Hero() {
           <motion.div
             initial="hidden"
             animate="visible"
-            custom={0.32}
+            custom={0.34}
             variants={fadeUp}
             className="mt-9 flex flex-wrap gap-3"
           >
-            <a href="#current-teaching" className="btn btn-primary">
-              {t.hero.primaryCta}
+            <a href="#start-learning" className="btn btn-primary">
+              {t.premium.startCta}
               <ArrowRight size={17} aria-hidden="true" />
             </a>
-            <a href="#contact" className="btn btn-secondary">
-              {t.hero.secondaryCta}
+            <a href="#current-teaching" className="btn btn-on-ink">
+              {t.hero.primaryCta}
             </a>
             <a
               href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
               aria-label={`${t.hero.whatsappCta} ${t.common.externalLinkSr}`}
-              className="btn btn-secondary"
+              className="btn btn-on-ink"
             >
               <MessageCircle size={16} aria-hidden="true" />
               {t.hero.whatsappCta}
@@ -115,19 +139,19 @@ export default function Hero() {
           <motion.p
             initial="hidden"
             animate="visible"
-            custom={0.38}
+            custom={0.4}
             variants={fadeUp}
-            className="mt-7 flex items-center gap-2 text-sm text-[var(--text-muted)]"
+            className="mt-7 flex items-center gap-2 text-sm text-white/75"
           >
-            <MapPin size={15} aria-hidden="true" className="text-[var(--highlight)]" />
+            <MapPin size={15} aria-hidden="true" className="text-[var(--highlight-on-ink)]" />
             {profile.location[lang]}
           </motion.p>
         </div>
 
         <motion.div
-          initial={{ opacity: 0, y: 24 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.2, ease: "easeOut" }}
+          initial={{ opacity: 0, y: 28, scale: 0.98 }}
+          animate={{ opacity: 1, y: 0, scale: 1 }}
+          transition={{ duration: 0.9, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
         >
           <HeroVisual />
         </motion.div>

@@ -58,7 +58,7 @@ export const profile = {
     email: "inglesdesupervivenciaa@gmail.com",
   },
 
-  linkedinUrl: "https://www.linkedin.com/in/jack-christopher-rodr%C3%ADguez-601b2816/",
+  linkedinUrl: "https://www.linkedin.com/in/jack-rodr%C3%ADguez-belandria-601b2816/",
 
   statusLabel: {
     en: "Currently Active",

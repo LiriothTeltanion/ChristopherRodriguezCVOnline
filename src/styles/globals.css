@@ -627,3 +627,86 @@ h2,
     padding-inline: 0;
   }
 }
+
+/* ---------------------------------------------------------------------------
+   Premium editorial layer (2026-12-11): photographic hero, photo bands and
+   program cards. Photos are decorative AI illustrations of places and
+   objects; text always sits on a navy veil that keeps WCAG AA contrast.
+   ------------------------------------------------------------------------ */
+.hero-photo {
+  background-color: #06142b;
+  color: #ffffff;
+}
+
+.hero-veil {
+  background:
+    linear-gradient(
+      180deg,
+      rgb(4 12 28 / 0.55) 0%,
+      transparent 22%,
+      transparent 70%,
+      rgb(4 12 28 / 0.75) 100%
+    ),
+    linear-gradient(
+      100deg,
+      rgb(4 14 32 / 0.94) 0%,
+      rgb(6 22 48 / 0.84) 42%,
+      rgb(6 22 48 / 0.5) 72%,
+      rgb(6 22 48 / 0.62) 100%
+    );
+}
+
+@media (max-width: 1023px) {
+  .hero-veil {
+    background: linear-gradient(
+      180deg,
+      rgb(4 14 32 / 0.74) 0%,
+      rgb(6 22 48 / 0.84) 55%,
+      rgb(4 12 28 / 0.95) 100%
+    );
+  }
+}
+
+.hero-photo .btn-on-ink {
+  background: rgb(255 255 255 / 0.08);
+  backdrop-filter: blur(8px);
+}
+
+.hero-photo .btn-on-ink:hover {
+  background: rgb(255 255 255 / 0.16);
+}
+
+.photo-band {
+  background-color: #06142b;
+}
+
+.program-card {
+  background:
+    radial-gradient(
+      120% 80% at 100% 0%,
+      color-mix(in srgb, var(--flag-navy) 7%, transparent),
+      transparent 60%
+    ),
+    var(--bg-elevated);
+}
+
+@media print {
+  .hero-photo,
+  .photo-band {
+    background: none;
+    color: #000000;
+  }
+
+  .hero-photo img,
+  .photo-band img,
+  .hero-veil {
+    display: none;
+  }
+}
+
+@media print {
+  .hero-photo *,
+  .photo-band * {
+    color: #000000 !important;
+  }
+}
