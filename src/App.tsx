@@ -14,6 +14,8 @@ import ServicesSection from "./components/ServicesSection";
 import TeachingPhilosophy from "./components/TeachingPhilosophy";
 import StatsSection from "./components/StatsSection";
 import ContactSection from "./components/ContactSection";
+import StartLearningSection from "./components/StartLearningSection";
+import { PhotoBand } from "./components/PhotoBand";
 import Footer from "./components/Footer";
 
 function DocumentMeta() {
@@ -48,6 +50,9 @@ function DocumentMeta() {
 }
 
 function AppShell() {
+  const { t } = useApp();
+  const bands = t.premium.bands;
+
   return (
     <>
       <DocumentMeta />
@@ -55,12 +60,21 @@ function AppShell() {
       <main id="main-content">
         <Hero />
         <AboutSection />
+        <PhotoBand image="library" eyebrow={bands.library.eyebrow} line={bands.library.line} />
         <CurrentTeachingSection />
+        <StartLearningSection />
         <ProfessionalEcosystem />
         <ExperienceTimeline />
+        <PhotoBand
+          image="travel"
+          eyebrow={bands.travel.eyebrow}
+          line={bands.travel.line}
+          align="end"
+        />
         <InternationalExperience />
         <SurvivalEnglishSection />
         <ServicesSection />
+        <PhotoBand image="papers" eyebrow={bands.papers.eyebrow} line={bands.papers.line} />
         <TeachingPhilosophy />
         <StatsSection />
         <ContactSection />

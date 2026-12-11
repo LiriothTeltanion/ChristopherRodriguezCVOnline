@@ -32,3 +32,16 @@ using the same viewports and settings for both states.
 Unchanged: role data and `displayOrder`, the metric verification gate,
 English as the default language with full Spanish parity, light/dark themes,
 keyboard and screen-reader behavior, and reduced-motion support.
+
+## Round 2 · premium landing (2026-12-11)
+
+Captures in `round-2/` compare the live round-1 site (left) with the premium version (right), taken with the same viewport, theme and reduced-motion settings.
+
+- **Photographic hero:** a large editorial flag photo behind a navy veil, with a slow parallax drift that turns off under reduced motion.
+- **Editorial photo bands** between chapters (library, travel, lesson plans) and photos in "Currently Teaching" and "Start learning".
+- **English programs:** Conversational Bootcamp and Executive Voice Bootcamp, with the levels, format and focus areas exactly as Christopher announces them on LinkedIn. Each card links to WhatsApp with a prefilled message.
+- **Start learning:** three steps to begin, WhatsApp and email calls to action, and a LinkedIn follow block.
+- **Scroll reveals:** section headings and cards fade in once as they enter the viewport.
+- **Fix:** the LinkedIn link pointed to a profile URL that no longer exists; it now uses the current one.
+
+All photographs are AI-generated illustrations of places and objects. None of them depicts Christopher or any other real person. Program details live in `src/data/programs.ts` and photos in `src/data/editorialImages.ts`, so both are easy to update.

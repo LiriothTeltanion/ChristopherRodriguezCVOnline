@@ -203,6 +203,61 @@ export const translations = {
       journeyIntro:
         "From elementary ESL classrooms in North Carolina to university continuing education and his own training venture: the path behind his teaching today.",
     },
+    premium: {
+      startCta: "Start Learning English",
+      programs: {
+        eyebrow: "English programs",
+        title: "Choose the program that fits your goals",
+        intro:
+          "Two online programs designed by Christopher to help learners communicate confidently in real-life, academic and professional situations.",
+        levelsLabel: "Levels",
+        formatLabel: "Format",
+        areasLabel: "Focus areas",
+        cta: "Ask about this program",
+        whatsappMessage: "Hello Christopher. I would like information about the {program}.",
+      },
+      bands: {
+        library: {
+          eyebrow: "From the classroom to the university",
+          line: "Twenty-eight years of teaching English, from primary school to university continuing education.",
+        },
+        travel: {
+          eyebrow: "Three countries, one mission",
+          line: "Classrooms in Venezuela, Colombia and the United States, now shared with learners online.",
+        },
+        papers: {
+          eyebrow: "Lessons with a purpose",
+          line: "English connected to real situations: work, study, travel and everyday conversation.",
+        },
+      },
+      startLearning: {
+        eyebrow: "Start learning",
+        title: "Ready to speak English with confidence?",
+        intro:
+          "Whether you are starting from zero, preparing for a job or polishing your fluency, Christopher plans each lesson around your level, your needs and your goals.",
+        stepsTitle: "How to begin",
+        steps: [
+          {
+            title: "Send a message",
+            text: "Write to Christopher on WhatsApp or by email and tell him what you want to achieve with English.",
+          },
+          {
+            title: "Talk about your goals",
+            text: "Together you review your current level, your schedule and the kind of English you need.",
+          },
+          {
+            title: "Start your lessons",
+            text: "Begin online lessons adapted to your level, with practice built around real communication.",
+          },
+        ],
+        whatsappCta: "Start on WhatsApp",
+        emailCta: "Send an Email",
+        badgeLabel: "years teaching English",
+        linkedinTitle: "Follow his work on LinkedIn",
+        linkedinText:
+          "Connect with Christopher on LinkedIn to follow his professional updates, programs and teaching journey.",
+      },
+    },
     footer: {
       rights: "All rights reserved.",
       backToTop: "Back to top",
@@ -418,6 +473,61 @@ export const translations = {
       present: "Actualidad",
       journeyIntro:
         "De las aulas de ESL de primaria en Carolina del Norte a la educación continua universitaria y su propio emprendimiento de formación: el camino detrás de su docencia actual.",
+    },
+    premium: {
+      startCta: "Empieza a aprender inglés",
+      programs: {
+        eyebrow: "Programas de inglés",
+        title: "Elige el programa que encaja con tus metas",
+        intro:
+          "Dos programas en línea diseñados por Christopher para ayudarte a comunicarte con seguridad en situaciones reales, académicas y profesionales.",
+        levelsLabel: "Niveles",
+        formatLabel: "Modalidad",
+        areasLabel: "Áreas de enfoque",
+        cta: "Consultar por este programa",
+        whatsappMessage: "Hola Christopher. Me gustaría recibir información sobre el {program}.",
+      },
+      bands: {
+        library: {
+          eyebrow: "Del aula a la universidad",
+          line: "Veintiocho años enseñando inglés, desde la primaria hasta la educación continua universitaria.",
+        },
+        travel: {
+          eyebrow: "Tres países, una misión",
+          line: "Aulas en Venezuela, Colombia y Estados Unidos, hoy al alcance de estudiantes en línea.",
+        },
+        papers: {
+          eyebrow: "Clases con propósito",
+          line: "Inglés conectado con situaciones reales: trabajo, estudios, viajes y conversación cotidiana.",
+        },
+      },
+      startLearning: {
+        eyebrow: "Empieza a aprender",
+        title: "¿Listo para hablar inglés con confianza?",
+        intro:
+          "Tanto si empiezas desde cero como si te preparas para un trabajo o quieres pulir tu fluidez, Christopher planifica cada clase según tu nivel, tus necesidades y tus objetivos.",
+        stepsTitle: "Cómo empezar",
+        steps: [
+          {
+            title: "Envía un mensaje",
+            text: "Escríbele a Christopher por WhatsApp o por correo y cuéntale qué quieres lograr con el inglés.",
+          },
+          {
+            title: "Habla de tus objetivos",
+            text: "Juntos revisan tu nivel actual, tu horario y el tipo de inglés que necesitas.",
+          },
+          {
+            title: "Comienza tus clases",
+            text: "Empieza clases en línea adaptadas a tu nivel, con práctica centrada en la comunicación real.",
+          },
+        ],
+        whatsappCta: "Empezar por WhatsApp",
+        emailCta: "Enviar un correo",
+        badgeLabel: "años enseñando inglés",
+        linkedinTitle: "Sigue su trabajo en LinkedIn",
+        linkedinText:
+          "Conecta con Christopher en LinkedIn para seguir sus novedades profesionales, sus programas y su trayectoria docente.",
+      },
     },
     footer: {
       rights: "Todos los derechos reservados.",

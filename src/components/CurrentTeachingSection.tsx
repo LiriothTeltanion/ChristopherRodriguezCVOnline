@@ -3,6 +3,8 @@ import { Compass, GraduationCap, Globe } from "lucide-react";
 import { useApp } from "../context/AppContext";
 import { currentRoles } from "../data/currentRoles";
 import { CurrentRoleCard } from "./CurrentRoleCard";
+import { EditorialImage } from "./EditorialImage";
+import { Reveal } from "./Reveal";
 import { SectionHeading } from "./SectionHeading";
 
 const roleIcons: Record<string, typeof Globe> = {
@@ -31,20 +33,34 @@ export default function CurrentTeachingSection() {
       aria-labelledby="current-teaching-title"
     >
       <div className="container-page">
-        <SectionHeading
-          id="current-teaching-title"
-          eyebrow={t.eyebrows.currentTeaching}
-          title={t.currentTeaching.title}
-        >
-          <p className="lead mt-5">{t.currentTeaching.subtitle}</p>
-        </SectionHeading>
+        <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
+          <div>
+            <SectionHeading
+              id="current-teaching-title"
+              eyebrow={t.eyebrows.currentTeaching}
+              title={t.currentTeaching.title}
+            >
+              <p className="lead mt-5">{t.currentTeaching.subtitle}</p>
+            </SectionHeading>
 
-        <div className="mt-5 max-w-3xl space-y-3">
-          {t.currentTeaching.introduction.map((paragraph, index) => (
-            <p key={index} className="leading-relaxed text-[var(--text)]">
-              {paragraph}
-            </p>
-          ))}
+            <div className="mt-5 max-w-3xl space-y-3">
+              {t.currentTeaching.introduction.map((paragraph, index) => (
+                <p key={index} className="leading-relaxed text-[var(--text)]">
+                  {paragraph}
+                </p>
+              ))}
+            </div>
+          </div>
+
+          <Reveal delay={0.1}>
+            <div className="overflow-hidden rounded-[1.75rem] shadow-[0_40px_80px_-40px_hsl(var(--shadow-color)/0.9)] ring-1 ring-[var(--border)]">
+              <EditorialImage
+                id="online-class"
+                className="aspect-[16/10] w-full object-cover"
+                sizes="(min-width: 1024px) 40vw, 100vw"
+              />
+            </div>
+          </Reveal>
         </div>
 
         <div

@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { Reveal } from "./Reveal";
 
 type SectionHeadingProps = {
   id: string;
@@ -25,7 +26,7 @@ export function SectionHeading({
   const centered = align === "center";
 
   return (
-    <div className={centered ? "mx-auto max-w-3xl text-center" : "max-w-3xl"}>
+    <Reveal className={centered ? "mx-auto max-w-3xl text-center" : "max-w-3xl"}>
       <p className="eyebrow" style={onInk ? { color: "var(--highlight-on-ink)" } : undefined}>
         {eyebrow}
       </p>
@@ -38,6 +39,6 @@ export function SectionHeading({
       </h2>
       <span aria-hidden="true" className={`title-rule ${centered ? "mx-auto" : ""}`} />
       {children}
-    </div>
+    </Reveal>
   );
 }
