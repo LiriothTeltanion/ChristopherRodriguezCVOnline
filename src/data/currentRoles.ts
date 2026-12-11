@@ -10,6 +10,8 @@ import survivalEnglishLogo from "../assets/survival-english-logo.jpg";
  */
 export const currentRoles: ProfessionalRole[] = [
   {
+    // Start date and the New York-based online program confirmed by
+    // Christopher on 2026-12-11. LinkedIn still shows an older 2018 entry.
     id: "immersion",
     role: {
       en: "Online English Teacher",
@@ -62,6 +64,8 @@ export const currentRoles: ProfessionalRole[] = [
     verification: ["userConfirmed", "cvReported"],
   },
   {
+    // Pending: Christopher has not yet confirmed whether this role is still
+    // current (LinkedIn lists 1992 – 2006). Keep it as is until he does.
     id: "unet",
     role: {
       en: "English Teacher, Continuing Education Division",

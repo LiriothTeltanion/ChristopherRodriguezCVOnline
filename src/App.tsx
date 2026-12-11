@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { MotionConfig } from "framer-motion";
 import { AppProvider, useApp } from "./context/AppContext";
-import { seo } from "./data/seo";
+import { languageUrls, seo } from "./data/seo";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
 import AboutSection from "./components/AboutSection";
@@ -24,6 +24,7 @@ import PortfolioSection from "./components/PortfolioSection";
 import TrustStrip from "./components/TrustStrip";
 import MottoMarquee from "./components/MottoMarquee";
 import Footer from "./components/Footer";
+import StructuredData from "./components/StructuredData";
 
 function DocumentMeta() {
   const { lang } = useApp();
@@ -49,6 +50,14 @@ function DocumentMeta() {
     const ogLocale = document.querySelector('meta[property="og:locale"]');
     ogLocale?.setAttribute("content", lang === "en" ? "en_US" : "es_ES");
 
+    const ogLocaleAlternate = document.querySelector('meta[property="og:locale:alternate"]');
+    ogLocaleAlternate?.setAttribute("content", lang === "en" ? "es_ES" : "en_US");
+
+    // Each language is its own page for search engines, so the canonical
+    // link and og:url follow the active language.
+    document.querySelector('link[rel="canonical"]')?.setAttribute("href", languageUrls[lang]);
+    document.querySelector('meta[property="og:url"]')?.setAttribute("content", languageUrls[lang]);
+
     const keywords = document.querySelector('meta[name="keywords"]');
     keywords?.setAttribute("content", seo.keywords[lang].join(", "));
   }, [lang]);
@@ -63,6 +72,7 @@ function AppShell() {
   return (
     <>
       <DocumentMeta />
+      <StructuredData />
       <Header />
       <main id="main-content">
         <Hero />

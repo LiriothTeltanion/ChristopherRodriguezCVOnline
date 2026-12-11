@@ -85,7 +85,7 @@ export function ExperienceDetails({
             onClick={() => setExpanded((prev) => !prev)}
             aria-expanded={expanded}
             aria-controls={panelId}
-            className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-[var(--accent)] hover:underline"
+            className="mt-3 inline-flex min-h-6 items-center gap-1.5 text-sm font-semibold text-[var(--accent)] hover:underline"
           >
             {expanded ? showLessLabel : learnMoreLabel}
             <ChevronDown
