@@ -136,12 +136,17 @@ export const portfolioCases: PortfolioCase[] = [
       es: "Christopher escribe novelas románticas en inglés para Amazon, narra en inglés y en español, y trabaja como traductor e intérprete entre ambos idiomas.",
     },
     highlights: [
-      { en: "Letters to an Impossible Love", es: "Letters to an Impossible Love" },
       {
-        en: "Romantic Adventures of an English Knight",
-        es: "Romantic Adventures of an English Knight",
+        en: "Letters To An Impossible Love (2020), on Amazon",
+        es: "Letters To An Impossible Love (2020), en Amazon",
       },
-      { en: "Luna, la chica del Jardín", es: "Luna, la chica del Jardín" },
+      {
+        en: "Romantic Adventures of an English Knight (2021), on Amazon",
+        es: "Romantic Adventures of an English Knight (2021), en Amazon",
+      },
+      // "Luna, la chica del Jardín" is listed on LinkedIn but was not found on
+      // Amazon on 2026-12-11; it returns once Christopher confirms where it is
+      // published.
     ],
   },
 ];

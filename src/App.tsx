@@ -21,6 +21,7 @@ import MethodSection from "./components/MethodSection";
 import CredentialsSection from "./components/CredentialsSection";
 import FaqSection from "./components/FaqSection";
 import PortfolioSection from "./components/PortfolioSection";
+import BooksSection from "./components/BooksSection";
 import TrustStrip from "./components/TrustStrip";
 import MottoMarquee from "./components/MottoMarquee";
 import Footer from "./components/Footer";
@@ -85,6 +86,7 @@ function AppShell() {
         <StartLearningSection />
         <MottoMarquee />
         <PortfolioSection />
+        <BooksSection />
         <ProfessionalEcosystem />
         <ExperienceTimeline />
         <PhotoBand

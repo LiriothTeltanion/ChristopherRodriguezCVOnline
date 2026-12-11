@@ -245,6 +245,18 @@ export const translations = {
           sourceNote:
             "Based on Christopher's LinkedIn profile and posts, reviewed on December 11, 2026.",
         },
+        books: {
+          eyebrow: "Published author",
+          title: "Books by Christopher on Amazon",
+          intro:
+            "Short reads in English, written by Christopher and published on Amazon in paperback and Kindle editions.",
+          published: "Published in",
+          pages: "pages",
+          paperback: "Paperback on Amazon",
+          kindle: "Kindle edition",
+          newTab: "opens Amazon in a new tab",
+          coverNote: "Cover illustrations made for this page; the original covers are on Amazon.",
+        },
         trust: {
           title: "Institutions and programs in his career",
           channelCta: "Follow the Survival English channel on WhatsApp",
@@ -570,6 +582,19 @@ export const translations = {
             "De las escuelas públicas de Carolina del Norte a las aulas universitarias y sus propios bootcamps en línea: los proyectos que formaron la manera en que Christopher enseña hoy.",
           sourceNote:
             "Basado en el perfil y las publicaciones de LinkedIn de Christopher, revisados el 11 de diciembre de 2026.",
+        },
+        books: {
+          eyebrow: "Autor publicado",
+          title: "Libros de Christopher en Amazon",
+          intro:
+            "Lecturas breves en inglés, escritas por Christopher y publicadas en Amazon en tapa blanda y Kindle.",
+          published: "Publicado en",
+          pages: "páginas",
+          paperback: "Tapa blanda en Amazon",
+          kindle: "Edición Kindle",
+          newTab: "abre Amazon en una pestaña nueva",
+          coverNote:
+            "Portadas ilustrativas hechas para esta página; las originales están en Amazon.",
         },
         trust: {
           title: "Instituciones y programas de su trayectoria",

@@ -744,3 +744,77 @@ h2,
     display: none;
   }
 }
+
+/* Books layer (2026-12-11): typographic covers, not the real artwork. */
+.book-cover {
+  position: relative;
+  display: flex;
+  aspect-ratio: 2 / 3;
+  width: 100%;
+  max-width: 11rem;
+  margin-inline: auto;
+  overflow: hidden;
+  border-radius: 0.35rem 0.75rem 0.75rem 0.35rem;
+  background:
+    radial-gradient(120% 80% at 20% 0%, rgb(255 255 255 / 0.14), transparent 60%), var(--cover-bg);
+  color: var(--cover-ink);
+  box-shadow:
+    0 18px 30px -12px var(--shadow-color),
+    inset -6px 0 12px rgb(0 0 0 / 0.18);
+  transform: rotate(-2deg);
+  transition: transform 0.4s ease;
+}
+.card:hover .book-cover {
+  transform: rotate(0deg) translateY(-4px);
+}
+.book-cover__spine {
+  width: 0.7rem;
+  flex-shrink: 0;
+  background: linear-gradient(90deg, rgb(0 0 0 / 0.35), rgb(255 255 255 / 0.08));
+}
+.book-cover__frame {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  margin: 0.6rem;
+  padding: 0.9rem 0.6rem;
+  border: 1px solid var(--cover-accent);
+  text-align: center;
+}
+.book-cover__star {
+  color: var(--cover-accent);
+  font-size: 0.9rem;
+}
+.book-cover__title {
+  margin-top: 0.6rem;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  line-height: 1.15;
+}
+.book-cover__rule {
+  width: 2rem;
+  height: 2px;
+  margin: 0.7rem 0;
+  background: var(--cover-accent);
+}
+.book-cover__subtitle {
+  font-size: 0.68rem;
+  font-style: italic;
+  line-height: 1.3;
+  opacity: 0.9;
+}
+.book-cover__author {
+  margin-top: auto;
+  font-size: 0.6rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cover-accent);
+}
+@media (prefers-reduced-motion: reduce) {
+  .book-cover,
+  .card:hover .book-cover {
+    transform: none;
+    transition: none;
+  }
+}
