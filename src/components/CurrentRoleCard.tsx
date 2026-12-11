@@ -29,12 +29,12 @@ export function CurrentRoleCard({ role, lang, Icon }: CurrentRoleCardProps) {
   const FlagIcon = role.locationFlag ? FLAG_ICONS[role.locationFlag] : null;
 
   return (
-    <div className="card flex h-full flex-col gap-4 p-6">
+    <div className="card card-ribbon card-hover flex h-full flex-col gap-4 p-6 pt-7">
       <div className="flex items-start justify-between gap-3">
         <div className="flex items-center gap-3">
           <div
             aria-hidden="true"
-            className="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--bg-muted)] text-[var(--accent)]"
+            className="flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-[var(--flag-navy)] text-white shadow-[0_10px_20px_-12px_var(--flag-navy)]"
           >
             {role.logo ? (
               <img src={role.logo} alt="" className="h-full w-full object-cover" />
@@ -55,7 +55,9 @@ export function CurrentRoleCard({ role, lang, Icon }: CurrentRoleCardProps) {
       </div>
 
       <div>
-        <h3 className="text-lg font-bold text-[var(--text)]">{role.role[lang]}</h3>
+        <h3 className="font-display text-xl leading-snug font-semibold text-[var(--text)]">
+          {role.role[lang]}
+        </h3>
         <p className="mt-1 flex items-center gap-1.5 text-sm text-[var(--text-muted)]">
           {FlagIcon ? <FlagIcon size={16} className="rounded-[2px]" aria-hidden="true" /> : null}
           {role.location[lang]}

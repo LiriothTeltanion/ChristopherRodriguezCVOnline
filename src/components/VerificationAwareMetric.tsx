@@ -15,11 +15,11 @@ type VerificationAwareMetricProps = {
  */
 export function VerificationAwareMetric({ metric, lang }: VerificationAwareMetricProps) {
   return (
-    <div className="card flex flex-col gap-1 p-6 text-center">
-      <span className="gradient-text text-4xl font-extrabold tracking-tight sm:text-5xl">
+    <div className="card card-ribbon card-hover flex flex-col gap-1.5 p-6 pt-8 text-center">
+      <span className="font-display text-5xl font-bold tracking-tight text-[var(--highlight)] sm:text-6xl">
         {metric.value}
       </span>
-      <span className="text-sm font-medium text-[var(--text-muted)]">{metric.label[lang]}</span>
+      <span className="text-sm font-semibold text-[var(--text)]">{metric.label[lang]}</span>
       {metric.detail ? (
         <span className="text-xs text-[var(--text-muted)]">{metric.detail[lang]}</span>
       ) : null}

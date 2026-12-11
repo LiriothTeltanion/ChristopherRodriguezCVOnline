@@ -33,7 +33,7 @@ export const translations = {
     },
     colorThemeSwitcher: {
       label: "Accent color",
-      teal: "Teal",
+      liberty: "Liberty navy",
       golden: "Golden",
       azul: "Blue",
       selected: "Selected",
@@ -51,6 +51,11 @@ export const translations = {
       whatsappCta: "Ask About English Lessons",
       whatsappMessage:
         "Hello Christopher. I visited your professional portfolio and would like information about your English lessons or training programs.",
+      currentlyAt: "Currently teaching at",
+      cardTitle: "English Educator · ESL Specialist",
+      cardSubtitle: "Curriculum designer and published author",
+      visualLabel:
+        "Illustrated profile card: Christopher Rodríguez, English educator, with his three current teaching roles.",
     },
     about: {
       title: "About Christopher",
@@ -182,6 +187,22 @@ export const translations = {
       whatsappMessage:
         "Hello Christopher. I visited your professional portfolio and would like information about your English lessons or training programs.",
     },
+    eyebrows: {
+      about: "Meet the educator",
+      currentTeaching: "Active today",
+      ecosystem: "How it connects",
+      experience: "Career journey",
+      international: "Three countries",
+      services: "How he can help",
+      philosophy: "Teaching philosophy",
+      stats: "At a glance",
+      contact: "Let's connect",
+    },
+    experienceExtras: {
+      present: "Present",
+      journeyIntro:
+        "From elementary ESL classrooms in North Carolina to university continuing education and his own training venture: the path behind his teaching today.",
+    },
     footer: {
       rights: "All rights reserved.",
       backToTop: "Back to top",
@@ -224,7 +245,7 @@ export const translations = {
     },
     colorThemeSwitcher: {
       label: "Color de acento",
-      teal: "Verde azulado",
+      liberty: "Azul Libertad",
       golden: "Dorado",
       azul: "Azul",
       selected: "Seleccionado",
@@ -242,6 +263,11 @@ export const translations = {
       whatsappCta: "Consultar sobre Clases de Inglés",
       whatsappMessage:
         "Hola Christopher. Visité tu portafolio profesional y quisiera información sobre tus clases de inglés o programas de capacitación.",
+      currentlyAt: "Actualmente enseña en",
+      cardTitle: "Educador de Inglés · Especialista en ESL",
+      cardSubtitle: "Diseñador curricular y autor publicado",
+      visualLabel:
+        "Tarjeta ilustrada de perfil: Christopher Rodríguez, educador de inglés, con sus tres roles docentes actuales.",
     },
     about: {
       title: "Acerca de Christopher",
@@ -376,6 +402,22 @@ export const translations = {
       emailOption: "Correo electrónico",
       whatsappMessage:
         "Hola Christopher. Visité tu portafolio profesional y quisiera información sobre tus clases de inglés o programas de capacitación.",
+    },
+    eyebrows: {
+      about: "Conoce al educador",
+      currentTeaching: "Activo hoy",
+      ecosystem: "Cómo se conecta",
+      experience: "Trayectoria profesional",
+      international: "Tres países",
+      services: "Cómo puede ayudarte",
+      philosophy: "Filosofía docente",
+      stats: "En cifras",
+      contact: "Conversemos",
+    },
+    experienceExtras: {
+      present: "Actualidad",
+      journeyIntro:
+        "De las aulas de ESL de primaria en Carolina del Norte a la educación continua universitaria y su propio emprendimiento de formación: el camino detrás de su docencia actual.",
     },
     footer: {
       rights: "Todos los derechos reservados.",

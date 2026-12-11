@@ -2,72 +2,102 @@
 
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
+/*
+ * Design language: "Liberty classroom".
+ * A restrained American palette (Old Glory navy, Old Glory red, paper white)
+ * with a serif display face for headings. Stars and stripes are used as
+ * small accents and quiet textures, never as large flat flags behind text.
+ *
+ * Flag colors (--flag-*) stay constant across accent themes so decorative
+ * stars/stripes always read as American; the interactive accent (--accent*)
+ * follows the accent picker.
+ */
 :root {
-  --bg: #f6f9f9;
+  --bg: #fbfaf6;
   --bg-elevated: #ffffff;
-  --bg-muted: #eef4f3;
-  --text: #101c1b;
-  --text-muted: #47605c;
-  --border: #d7e4e1;
-  --accent: #0f766e;
-  --accent-strong: #115e59;
-  --accent-soft: #2dd4bf;
-  --status-active: #0d9488;
-  --focus-ring: #0f766e;
-  --shadow-color: 175 40% 40%;
+  --bg-muted: #f2efe6;
+  --bg-ink: #0a1f3d;
+  --text: #0b1b33;
+  --text-muted: #46546b;
+  --text-on-ink: #f6f3ea;
+  --text-on-ink-muted: #b9c4d6;
+  --highlight-on-ink: #ff8f9b;
+  --border: #e1dccd;
+  --accent: #0a3161;
+  --accent-strong: #061f40;
+  --accent-soft: #b22234;
+  --highlight: #b22234;
+  --status-active: #15803d;
+  --focus-ring: #b22234;
+  --shadow-color: 215 45% 25%;
+
+  --flag-navy: #0a3161;
+  --flag-red: #b22234;
+  --flag-white: #ffffff;
+  --star: #c8a24a;
 
   color-scheme: light;
 }
 
 :root[data-theme="dark"] {
-  --bg: #071414;
-  --bg-elevated: #0c1e1d;
-  --bg-muted: #102826;
-  --text: #eafbf7;
-  --text-muted: #9fc2bc;
-  --border: #1c3835;
-  --accent: #2dd4bf;
-  --accent-strong: #5eead4;
-  --accent-soft: #14b8a6;
-  --status-active: #34d399;
-  --focus-ring: #5eead4;
-  --shadow-color: 175 70% 3%;
+  --bg: #050d1c;
+  --bg-elevated: #0b1a31;
+  --bg-muted: #10233f;
+  --bg-ink: #081428;
+  --text: #f4f1ea;
+  --text-muted: #a9b6cc;
+  --text-on-ink: #f4f1ea;
+  --text-on-ink-muted: #a9b6cc;
+  --highlight-on-ink: #ff8f9b;
+  --border: #1d3356;
+  --accent: #8db0ff;
+  --accent-strong: #c2d4ff;
+  --accent-soft: #ff7080;
+  --highlight: #ff7080;
+  --status-active: #4ade80;
+  --focus-ring: #ff8a96;
+  --shadow-color: 220 80% 2%;
+
+  --flag-navy: #1b3f7a;
+  --flag-red: #d23a4c;
+  --flag-white: #f4f1ea;
+  --star: #e3c26f;
 
   color-scheme: dark;
 }
 
-/* Color theme variants — an accent-only overlay on top of light/dark.
-   --status-active intentionally never changes here: the "currently
-   teaching" pulse stays green/teal regardless of accent, per spec. */
+/* Accent theme overlays. --status-active and the flag colors intentionally
+   never change here: the "currently teaching" pulse stays green and the
+   stars and stripes stay American regardless of accent. */
 :root[data-color-theme="golden"] {
-  --accent: #b45309;
-  --accent-strong: #92400e;
-  --accent-soft: #f59e0b;
-  --focus-ring: #b45309;
-  --shadow-color: 38 70% 40%;
+  --accent: #8a5a00;
+  --accent-strong: #5f3d00;
+  --accent-soft: #b22234;
+  --focus-ring: #8a5a00;
+  --shadow-color: 38 60% 30%;
 }
 
 :root[data-theme="dark"][data-color-theme="golden"] {
-  --accent: #fbbf24;
-  --accent-strong: #fcd34d;
-  --accent-soft: #f59e0b;
-  --focus-ring: #fbbf24;
+  --accent: #f2c766;
+  --accent-strong: #ffe1a1;
+  --accent-soft: #ff7080;
+  --focus-ring: #f2c766;
   --shadow-color: 38 70% 3%;
 }
 
 :root[data-color-theme="azul"] {
   --accent: #1d4ed8;
   --accent-strong: #1e3a8a;
-  --accent-soft: #38bdf8;
+  --accent-soft: #b22234;
   --focus-ring: #1d4ed8;
-  --shadow-color: 217 60% 45%;
+  --shadow-color: 217 60% 40%;
 }
 
 :root[data-theme="dark"][data-color-theme="azul"] {
-  --accent: #60a5fa;
-  --accent-strong: #93c5fd;
-  --accent-soft: #38bdf8;
-  --focus-ring: #60a5fa;
+  --accent: #7cc4fa;
+  --accent-strong: #bae3ff;
+  --accent-soft: #ff7080;
+  --focus-ring: #7cc4fa;
   --shadow-color: 217 70% 3%;
 }
 
@@ -84,7 +114,9 @@
   --color-status-active: var(--status-active);
 
   --font-sans:
-    "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    "Inter Variable", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, sans-serif;
+  --font-display: "Fraunces Variable", "Fraunces", Georgia, "Times New Roman", serif;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -106,13 +138,22 @@ body {
   background-color: var(--bg);
   color: var(--text);
   font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
   transition:
     background-color 0.25s ease,
     color 0.25s ease;
 }
 
+h1,
+h2,
+.font-display {
+  font-family: var(--font-display);
+  font-optical-sizing: auto;
+  letter-spacing: -0.015em;
+}
+
 ::selection {
-  background-color: var(--accent);
+  background-color: var(--flag-red);
   color: #ffffff;
 }
 
@@ -139,7 +180,7 @@ body {
   top: -60px;
   left: 1rem;
   z-index: 100;
-  background: var(--accent);
+  background: var(--flag-navy);
   color: #ffffff;
   padding: 0.65rem 1.1rem;
   border-radius: 0.5rem;
@@ -157,7 +198,7 @@ body {
 
 .container-page {
   width: 100%;
-  max-width: 72rem;
+  max-width: 76rem;
   margin-inline: auto;
   padding-inline: 1.25rem;
 }
@@ -168,18 +209,153 @@ body {
   }
 }
 
+/* ---------- Flag motifs ---------- */
+
+/* Thin red / white / navy ribbon (header top, card tops, dividers). */
+.flag-ribbon {
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    var(--flag-navy) 0 34%,
+    var(--flag-white) 34% 36%,
+    var(--flag-red) 36% 100%
+  );
+}
+
+/* Repeating horizontal stripes used as a soft texture. */
+.stripes-soft {
+  background-image: repeating-linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--flag-red) 9%, transparent) 0 14px,
+    transparent 14px 28px
+  );
+}
+
+/* Tiny star field used as a texture on navy surfaces. */
+.star-field {
+  background-image:
+    radial-gradient(circle at 25% 30%, rgb(255 255 255 / 0.55) 0 1px, transparent 1.6px),
+    radial-gradient(circle at 75% 70%, rgb(255 255 255 / 0.35) 0 1px, transparent 1.6px);
+  background-size: 34px 34px;
+}
+
+/* Section eyebrow with a small star, e.g. "★ CURRENTLY TEACHING". */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--highlight);
+}
+
+.eyebrow::before {
+  content: "";
+  width: 0.8rem;
+  height: 0.8rem;
+  flex-shrink: 0;
+  background: currentColor;
+  clip-path: polygon(
+    50% 0%,
+    61% 35%,
+    98% 35%,
+    68% 57%,
+    79% 91%,
+    50% 70%,
+    21% 91%,
+    32% 57%,
+    2% 35%,
+    39% 35%
+  );
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 650;
+  font-size: clamp(2rem, 1.4rem + 2.2vw, 3rem);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+/* Short red + navy bar under section titles. */
+.title-rule {
+  display: block;
+  width: 4.5rem;
+  height: 4px;
+  margin-top: 1.1rem;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--flag-red) 0 62%, var(--flag-navy) 62% 100%);
+}
+
+.lead {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+}
+
+/* ---------- Surfaces ---------- */
+
 .card {
+  position: relative;
   background-color: var(--bg-elevated);
   border: 1px solid var(--border);
-  border-radius: 1rem;
-  box-shadow: 0 10px 30px -18px hsl(var(--shadow-color) / 0.6);
+  border-radius: 1.1rem;
+  box-shadow:
+    0 1px 0 hsl(var(--shadow-color) / 0.04),
+    0 18px 40px -26px hsl(var(--shadow-color) / 0.55);
+}
+
+.card-hover {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-3px);
+  border-color: color-mix(in srgb, var(--accent) 35%, var(--border));
+  box-shadow:
+    0 1px 0 hsl(var(--shadow-color) / 0.05),
+    0 28px 50px -28px hsl(var(--shadow-color) / 0.7);
+}
+
+/* Card with a flag ribbon along its top edge. */
+.card-ribbon {
+  overflow: hidden;
+}
+
+.card-ribbon::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    var(--flag-navy) 0 34%,
+    var(--flag-white) 34% 36%,
+    var(--flag-red) 36% 100%
+  );
+}
+
+/* Deep navy band (ecosystem, numbers, footer). */
+.ink-surface {
+  background-color: var(--bg-ink);
+  color: var(--text-on-ink);
+}
+
+.band-muted {
+  background-color: var(--bg-muted);
 }
 
 .tag {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  padding: 0.3rem 0.7rem;
+  padding: 0.3rem 0.75rem;
   font-size: 0.78rem;
   font-weight: 500;
   border-radius: 999px;
@@ -188,20 +364,23 @@ body {
   border: 1px solid var(--border);
 }
 
+/* ---------- Buttons ---------- */
+
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  padding: 0.7rem 1.35rem;
-  border-radius: 0.65rem;
+  padding: 0.8rem 1.4rem;
+  border-radius: 0.7rem;
   font-weight: 600;
   font-size: 0.95rem;
   transition:
     transform 0.15s ease,
     background-color 0.2s ease,
     border-color 0.2s ease,
-    color 0.2s ease;
+    color 0.2s ease,
+    box-shadow 0.2s ease;
   white-space: nowrap;
 }
 
@@ -210,16 +389,27 @@ body {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+  background: var(--flag-red);
   color: #ffffff;
+  box-shadow: 0 12px 24px -14px color-mix(in srgb, var(--flag-red) 80%, transparent);
 }
 
 .btn-primary:hover {
   filter: brightness(1.08);
+  box-shadow: 0 16px 28px -14px color-mix(in srgb, var(--flag-red) 90%, transparent);
+}
+
+.btn-navy {
+  background: var(--flag-navy);
+  color: #ffffff;
+}
+
+.btn-navy:hover {
+  filter: brightness(1.15);
 }
 
 .btn-secondary {
-  background-color: transparent;
+  background-color: var(--bg-elevated);
   color: var(--text);
   border: 1.5px solid var(--border);
 }
@@ -229,20 +419,48 @@ body {
   color: var(--accent);
 }
 
+.btn-on-ink {
+  background: transparent;
+  color: var(--text-on-ink);
+  border: 1.5px solid rgb(255 255 255 / 0.28);
+}
+
+.btn-on-ink:hover {
+  border-color: #ffffff;
+}
+
+/* Two-tone navy to red emphasis used for short highlights. */
 .gradient-text {
-  background: linear-gradient(120deg, var(--accent-strong), var(--accent), var(--accent-soft));
+  background: linear-gradient(110deg, var(--accent) 0%, var(--accent) 45%, var(--highlight) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
-.hero-glow {
-  background: radial-gradient(
-    60% 60% at 50% 0%,
-    color-mix(in srgb, var(--accent) 16%, transparent),
-    transparent 70%
+/* Hand-drawn style underline for one hero word. */
+.underline-stroke {
+  background-image: linear-gradient(
+    transparent 72%,
+    color-mix(in srgb, var(--flag-red) 28%, transparent) 72% 92%,
+    transparent 92%
   );
 }
+
+.hero-backdrop {
+  background:
+    radial-gradient(
+      55% 60% at 85% 20%,
+      color-mix(in srgb, var(--flag-navy) 14%, transparent),
+      transparent 70%
+    ),
+    radial-gradient(
+      40% 50% at 5% 90%,
+      color-mix(in srgb, var(--flag-red) 9%, transparent),
+      transparent 70%
+    );
+}
+
+/* ---------- Navigation ---------- */
 
 .nav-link {
   position: relative;
@@ -253,8 +471,20 @@ body {
   padding-block: 0.25rem;
 }
 
+/* Between 1024 and 1279 px the full header (mark, six links, three controls)
+   must fit on one row in Spanish too, so the links get slightly smaller. */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .nav-link {
+    font-size: 0.86rem;
+  }
+}
+
+.nav-link:hover {
+  color: var(--text);
+}
+
 .nav-link[aria-current="true"] {
-  color: var(--accent);
+  color: var(--text);
 }
 
 .nav-link::after {
@@ -265,7 +495,7 @@ body {
   bottom: -4px;
   height: 2px;
   border-radius: 2px;
-  background: var(--accent);
+  background: var(--flag-red);
   transform: scaleX(0);
   transition: transform 0.2s ease;
 }
@@ -314,11 +544,32 @@ body {
   }
 }
 
+/* Gentle floating motion for hero badges (disabled for reduced motion). */
+@keyframes float-soft {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.float-soft {
+  animation: float-soft 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .float-soft {
+    animation: none;
+  }
+}
+
 /* Ecosystem connector diagram */
 .ecosystem-connector {
   flex: 1;
   height: 2px;
-  background: linear-gradient(90deg, var(--border), var(--accent-soft), var(--border));
+  background: repeating-linear-gradient(90deg, rgb(255 255 255 / 0.5) 0 6px, transparent 6px 12px);
   min-width: 2rem;
 }
 
@@ -326,8 +577,22 @@ body {
   .ecosystem-connector {
     width: 2px;
     height: 2rem;
-    background: linear-gradient(180deg, var(--border), var(--accent-soft), var(--border));
+    background: repeating-linear-gradient(
+      180deg,
+      rgb(255 255 255 / 0.5) 0 6px,
+      transparent 6px 12px
+    );
   }
+}
+
+/* Career timeline spine */
+.timeline-spine {
+  position: absolute;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  left: 0.6875rem;
+  width: 2px;
+  background: linear-gradient(180deg, var(--flag-red), var(--flag-navy) 55%, var(--border));
 }
 
 /* Print styles */
@@ -338,6 +603,11 @@ body {
 
   html,
   body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .ink-surface {
     background: #ffffff !important;
     color: #000000 !important;
   }
