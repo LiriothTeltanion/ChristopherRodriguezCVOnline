@@ -4,7 +4,7 @@ import { institutionLinks } from "../data/institutions";
 import { InstagramIcon, LinkedinIcon, TiktokIcon, YoutubeIcon } from "./icons/BrandIcons";
 
 const iconLinkClass =
-  "inline-flex h-9 w-9 items-center justify-center rounded-lg border border-[var(--border)] text-[var(--text-muted)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]";
+  "inline-flex h-9 w-9 items-center justify-center rounded-lg border border-white/20 text-[var(--text-on-ink-muted)] transition-colors hover:border-white hover:text-white";
 
 const socialIcons: Record<string, typeof YoutubeIcon> = {
   "survival-english-youtube": YoutubeIcon,
@@ -17,12 +17,25 @@ export default function Footer() {
   const socialLinks = institutionLinks["survival-english"] ?? [];
 
   return (
-    <footer className="border-t border-[var(--border)] py-8">
-      <div className="container-page flex flex-col items-center gap-3 text-center text-sm text-[var(--text-muted)] sm:flex-row sm:justify-between sm:text-start">
-        <p>
-          © {new Date().getFullYear()} {profile.displayName}. {t.footer.rights}
-        </p>
-        <div className="flex items-center gap-4">
+    <footer className="ink-surface relative overflow-hidden">
+      <div aria-hidden="true" className="flag-ribbon" />
+      <div
+        aria-hidden="true"
+        className="star-field pointer-events-none absolute inset-0 opacity-30"
+      />
+      <div className="container-page relative grid gap-8 py-12 md:grid-cols-[1.4fr_1fr] md:items-end">
+        <div>
+          <p className="font-display text-2xl font-semibold text-[var(--text-on-ink)]">
+            {profile.displayName}
+          </p>
+          <p className="mt-1 text-sm font-medium text-[var(--highlight-on-ink)]">
+            {profile.primaryTitle[lang]}
+          </p>
+          <p className="mt-4 max-w-xl text-sm leading-relaxed text-[var(--text-on-ink-muted)]">
+            {t.about.shortBio}
+          </p>
+        </div>
+        <div className="flex flex-col items-start gap-4 md:items-end">
           <div className="flex items-center gap-2">
             <a
               href={profile.linkedinUrl}
@@ -33,7 +46,7 @@ export default function Footer() {
             >
               <LinkedinIcon size={17} aria-hidden="true" />
             </a>
-            <span aria-hidden="true" className="h-5 w-px bg-[var(--border)]" />
+            <span aria-hidden="true" className="h-5 w-px bg-white/20" />
             {socialLinks.map((link) => {
               const SocialIcon = socialIcons[link.id] ?? YoutubeIcon;
               return (
@@ -50,10 +63,18 @@ export default function Footer() {
               );
             })}
           </div>
-          <a href="#hero" className="nav-link">
-            {t.footer.backToTop}
+          <a
+            href="#hero"
+            className="text-sm font-semibold text-[var(--text-on-ink)] underline-offset-4 hover:underline"
+          >
+            {t.footer.backToTop} ↑
           </a>
         </div>
+      </div>
+      <div className="relative border-t border-white/10">
+        <p className="container-page py-5 text-xs text-[var(--text-on-ink-muted)]">
+          © {new Date().getFullYear()} {profile.displayName}. {t.footer.rights}
+        </p>
       </div>
     </footer>
   );

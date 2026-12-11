@@ -3,13 +3,13 @@ import { useApp } from "../context/AppContext";
 import type { ColorTheme } from "../hooks/useColorTheme";
 
 const SWATCHES: { id: ColorTheme; hex: string }[] = [
-  { id: "teal", hex: "#0f766e" },
-  { id: "golden", hex: "#b45309" },
+  { id: "liberty", hex: "#0a3161" },
+  { id: "golden", hex: "#8a5a00" },
   { id: "azul", hex: "#1d4ed8" },
 ];
 
 /**
- * Accent color picker (teal / golden / blue). Independent of the
+ * Accent color picker (liberty navy / golden / blue). Independent of the
  * light/dark toggle — swatches never rely on color alone to signal the
  * active choice; a check icon and aria-pressed state carry that too.
  */
