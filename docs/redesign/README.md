@@ -56,3 +56,13 @@ Four new sections built from what Christopher publishes on his LinkedIn profile 
 - **Frequently asked questions:** native `<details>` elements, keyboard and screen-reader friendly with no script.
 
 All of this lives in `src/data/linkedinProfile.ts`: update the text in both languages and `linkedinLastReviewed` when the profile changes. Two new illustrations (café study table, credentials flat-lay) follow the same rule as before: no people.
+
+## Round 4 · portfolio depth (2026-12-11)
+
+- **Hero:** a glass stats row (28+ years, 3 countries, number of bootcamps, A1–C2) replaces the second hero paragraph, which already appears in About and Currently Teaching, so the calls to action and stats fit in the first screen.
+- **Trust strip:** the institutions in Christopher's verified history and a link to his public Survival English WhatsApp channel. Testimonials appear automatically once real, attributed ones are added to `src/data/portfolio.ts`.
+- **Programs:** four bootcamps, adding English for Baristas and Business English, each with the slogan Christopher uses for it.
+- **Motto ribbon:** a slow band with those slogans, still under reduced motion.
+- **Selected work:** five chapters (Survival English, North Carolina ESL, the Táchira pilot program, university ESP, author and narrator) with large photographs.
+
+No outcome metrics or testimonials are shown because none have been published.

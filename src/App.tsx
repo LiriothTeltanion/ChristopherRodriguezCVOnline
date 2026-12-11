@@ -20,6 +20,9 @@ import AudienceSection from "./components/AudienceSection";
 import MethodSection from "./components/MethodSection";
 import CredentialsSection from "./components/CredentialsSection";
 import FaqSection from "./components/FaqSection";
+import PortfolioSection from "./components/PortfolioSection";
+import TrustStrip from "./components/TrustStrip";
+import MottoMarquee from "./components/MottoMarquee";
 import Footer from "./components/Footer";
 
 function DocumentMeta() {
@@ -63,12 +66,15 @@ function AppShell() {
       <Header />
       <main id="main-content">
         <Hero />
+        <TrustStrip />
         <AboutSection />
         <PhotoBand image="library" eyebrow={bands.library.eyebrow} line={bands.library.line} />
         <CurrentTeachingSection />
         <AudienceSection />
         <MethodSection />
         <StartLearningSection />
+        <MottoMarquee />
+        <PortfolioSection />
         <ProfessionalEcosystem />
         <ExperienceTimeline />
         <PhotoBand

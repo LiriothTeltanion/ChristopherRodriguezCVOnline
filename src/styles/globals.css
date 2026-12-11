@@ -710,3 +710,37 @@ h2,
     color: #000000 !important;
   }
 }
+
+/* Portfolio depth layer (2026-12-11) */
+.trust-strip {
+  background: linear-gradient(180deg, var(--bg-elevated) 0%, transparent 100%);
+}
+
+.motto-track {
+  animation: motto-scroll 60s linear infinite;
+}
+
+.motto-marquee:hover .motto-track {
+  animation-play-state: paused;
+}
+
+@keyframes motto-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motto-track {
+    animation: none;
+  }
+}
+
+@media print {
+  .motto-marquee {
+    display: none;
+  }
+}

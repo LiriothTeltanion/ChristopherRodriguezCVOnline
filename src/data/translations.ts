@@ -209,7 +209,7 @@ export const translations = {
         eyebrow: "English programs",
         title: "Choose the program that fits your goals",
         intro:
-          "Two online programs designed by Christopher to help learners communicate confidently in real-life, academic and professional situations.",
+          "Four online bootcamps designed by Christopher to help learners communicate confidently in real-life, academic and professional situations.",
         levelsLabel: "Levels",
         formatLabel: "Format",
         areasLabel: "Focus areas",
@@ -231,6 +231,24 @@ export const translations = {
         },
       },
       depth: {
+        heroStats: {
+          years: "years teaching English",
+          countries: "countries: Venezuela, Colombia, USA",
+          bootcamps: "online bootcamps",
+          levels: "every level, beginner to proficiency",
+        },
+        portfolio: {
+          eyebrow: "Selected work",
+          title: "A teaching career built in three countries",
+          intro:
+            "From public schools in North Carolina to university classrooms and his own online bootcamps: the projects that shaped how Christopher teaches today.",
+          sourceNote:
+            "Based on Christopher's LinkedIn profile and posts, reviewed on December 11, 2026.",
+        },
+        trust: {
+          title: "Institutions and programs in his career",
+          channelCta: "Follow the Survival English channel on WhatsApp",
+        },
         audience: {
           eyebrow: "Who it is for",
           title: "English for the life you are building",
@@ -517,7 +535,7 @@ export const translations = {
         eyebrow: "Programas de inglés",
         title: "Elige el programa que encaja con tus metas",
         intro:
-          "Dos programas en línea diseñados por Christopher para ayudarte a comunicarte con seguridad en situaciones reales, académicas y profesionales.",
+          "Cuatro bootcamps en línea diseñados por Christopher para ayudarte a comunicarte con seguridad en situaciones reales, académicas y profesionales.",
         levelsLabel: "Niveles",
         formatLabel: "Modalidad",
         areasLabel: "Áreas de enfoque",
@@ -539,6 +557,24 @@ export const translations = {
         },
       },
       depth: {
+        heroStats: {
+          years: "años enseñando inglés",
+          countries: "países: Venezuela, Colombia, EE. UU.",
+          bootcamps: "bootcamps en línea",
+          levels: "todos los niveles, de principiante a dominio",
+        },
+        portfolio: {
+          eyebrow: "Trabajo destacado",
+          title: "Una trayectoria docente construida en tres países",
+          intro:
+            "De las escuelas públicas de Carolina del Norte a las aulas universitarias y sus propios bootcamps en línea: los proyectos que formaron la manera en que Christopher enseña hoy.",
+          sourceNote:
+            "Basado en el perfil y las publicaciones de LinkedIn de Christopher, revisados el 11 de diciembre de 2026.",
+        },
+        trust: {
+          title: "Instituciones y programas de su trayectoria",
+          channelCta: "Sigue el canal de Survival English en WhatsApp",
+        },
         audience: {
           eyebrow: "Para quién es",
           title: "Inglés para la vida que estás construyendo",

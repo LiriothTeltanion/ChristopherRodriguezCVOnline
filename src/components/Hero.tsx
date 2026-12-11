@@ -2,6 +2,7 @@ import { useRef } from "react";
 import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
 import { ArrowRight, MapPin, MessageCircle } from "lucide-react";
 import { useApp } from "../context/AppContext";
+import { programs } from "../data/programs";
 import { profile } from "../data/profile";
 import { EditorialImage } from "./EditorialImage";
 import { HeroVisual } from "./HeroVisual";
@@ -18,6 +19,13 @@ const fadeUp = {
 
 export default function Hero() {
   const { t, lang } = useApp();
+  const statsCopy = t.premium.depth.heroStats;
+  const heroStats = [
+    { value: "28+", label: statsCopy.years },
+    { value: "3", label: statsCopy.countries },
+    { value: String(programs.length), label: statsCopy.bootcamps },
+    { value: "A1–C2", label: statsCopy.levels },
+  ];
   const ref = useRef<HTMLElement>(null);
   const reduceMotion = useReducedMotion();
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
@@ -25,13 +33,15 @@ export default function Hero() {
   const photoScale = useTransform(scrollYProgress, [0, 1], [1.06, 1.14]);
 
   const whatsappHref = `${profile.contact.whatsappUrl}?text=${encodeURIComponent(t.hero.whatsappMessage)}`;
-  const [leadParagraph, ...otherParagraphs] = t.hero.description;
+  // Only the lead paragraph is shown here: the rest of the description is
+  // repeated in the Currently Teaching section right below the hero.
+  const [leadParagraph] = t.hero.description;
 
   return (
     <section
       ref={ref}
       id="hero"
-      className="hero-photo section relative isolate overflow-hidden pt-14 pb-24 sm:pt-20 lg:pt-24 lg:pb-32"
+      className="hero-photo section relative isolate overflow-hidden pt-14 pb-24 sm:pt-16 lg:pt-14 lg:pb-32"
       aria-label={t.nav.about}
     >
       {/* Editorial flag photograph with a slow parallax drift. */}
@@ -97,25 +107,13 @@ export default function Hero() {
           >
             {leadParagraph}
           </motion.p>
-          {otherParagraphs.map((paragraph, index) => (
-            <motion.p
-              key={index}
-              initial="hidden"
-              animate="visible"
-              custom={0.26 + index * 0.06}
-              variants={fadeUp}
-              className="mt-4 max-w-2xl leading-relaxed text-white/75"
-            >
-              {paragraph}
-            </motion.p>
-          ))}
 
           <motion.div
             initial="hidden"
             animate="visible"
             custom={0.34}
             variants={fadeUp}
-            className="mt-9 flex flex-wrap gap-3"
+            className="mt-7 flex flex-wrap gap-3"
           >
             <a href="#start-learning" className="btn btn-primary">
               {t.premium.startCta}
@@ -135,6 +133,27 @@ export default function Hero() {
               {t.hero.whatsappCta}
             </a>
           </motion.div>
+
+          <motion.dl
+            initial="hidden"
+            animate="visible"
+            custom={0.4}
+            variants={fadeUp}
+            className="hero-stats mt-6 grid max-w-2xl grid-cols-2 gap-3 sm:grid-cols-4"
+          >
+            {heroStats.map((stat) => (
+              <div
+                key={stat.label}
+                className="rounded-2xl border border-white/15 bg-white/[0.07] px-4 py-3 backdrop-blur-md"
+              >
+                <dt className="sr-only">{stat.label}</dt>
+                <dd className="font-display text-2xl leading-none font-bold text-white">
+                  {stat.value}
+                </dd>
+                <dd className="mt-1.5 text-xs leading-snug text-white/75">{stat.label}</dd>
+              </div>
+            ))}
+          </motion.dl>
 
           <motion.p
             initial="hidden"
