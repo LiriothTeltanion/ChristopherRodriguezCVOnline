@@ -11,13 +11,11 @@ type SectionHeadingProps = {
 };
 
 /**
- * Shared section header: a small starred eyebrow, a serif title and the
- * red/navy title rule. The eyebrow is plain text placed before the heading,
- * so screen readers hear "Career journey" and then the real h2.
+ * Section headings use a serif title and a decorative rule. Existing callers
+ * may still supply an eyebrow while the title remains the accessible label.
  */
 export function SectionHeading({
   id,
-  eyebrow,
   title,
   align = "start",
   onInk = false,
@@ -27,9 +25,6 @@ export function SectionHeading({
 
   return (
     <Reveal className={centered ? "mx-auto max-w-3xl text-center" : "max-w-3xl"}>
-      <p className="eyebrow" style={onInk ? { color: "var(--highlight-on-ink)" } : undefined}>
-        {eyebrow}
-      </p>
       <h2
         id={id}
         className="section-title mt-3"

@@ -2,7 +2,9 @@
 
 Bilingual (English/Spanish) professional portfolio for **Christopher Rodríguez** (Jack Christopher Rodríguez Belandria), an English educator, ESL specialist, curriculum designer and published author. Built as a fully static single-page application with React, TypeScript and Vite.
 
-**Live portfolio:** [liriothteltanion.github.io/ChristopherRodriguezCVOnline](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/) · **Current version:** `1.1.0` · [Changelog](CHANGELOG.md)
+**Live portfolio:** [liriothteltanion.github.io/ChristopherRodriguezCVOnline](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/) · **Current version:** `1.3.0` · [Changelog](CHANGELOG.md)
+
+The Equilibrio edition pairs a full-width photograph with a three-goal selector. Visitors can compare two teaching programs and choose a first step in English or Spanish.
 
 ## Client project at a glance
 

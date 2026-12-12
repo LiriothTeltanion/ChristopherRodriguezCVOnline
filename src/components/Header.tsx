@@ -92,7 +92,7 @@ export default function Header() {
       <a href="#main-content" className="skip-link">
         {t.skipLink}
       </a>
-      <div aria-hidden="true" className="flag-ribbon" />
+      <div aria-hidden="true" className="editorial-topline" />
       <div className="container-page flex h-[4.25rem] items-center justify-between gap-3 xl:gap-4">
         <a href="#hero" className="group flex items-center gap-2.5 whitespace-nowrap">
           <Monogram />

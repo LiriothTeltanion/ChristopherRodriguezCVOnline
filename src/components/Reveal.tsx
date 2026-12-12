@@ -10,15 +10,16 @@ type RevealProps = {
 };
 
 /**
- * Fades and lifts its content the first time it scrolls into view.
+ * Keeps every section visible on first paint.
+ * Existing API is retained for callers; movement is reserved for the hero.
  * MotionConfig reducedMotion="user" (App.tsx) turns the movement off for
  * people who ask their system for reduced motion.
  */
-export function Reveal({ children, className, delay = 0, distance = 24 }: RevealProps) {
+export function Reveal({ children, className, delay = 0 }: RevealProps) {
   return (
     <motion.div
       className={className}
-      initial={{ opacity: 0, y: distance }}
+      initial={false}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.2 }}
       transition={{ duration: 0.7, delay, ease: [0.22, 1, 0.36, 1] }}
