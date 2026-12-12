@@ -59,10 +59,10 @@ function AppShell() {
       <Header />
       <main id="main-content">
         <Hero />
+        <StartLearningSection />
         <AboutSection />
         <PhotoBand image="library" eyebrow={bands.library.eyebrow} line={bands.library.line} />
         <CurrentTeachingSection />
-        <StartLearningSection />
         <ProfessionalEcosystem />
         <ExperienceTimeline />
         <PhotoBand

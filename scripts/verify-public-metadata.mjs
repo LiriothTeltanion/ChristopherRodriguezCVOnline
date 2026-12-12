@@ -26,9 +26,9 @@ const sitemap = read("public/sitemap.xml");
 const readme = read("README.md");
 const tour = read("public/images/portfolio-tour.svg");
 
-assert.equal(packageJson.version, "1.1.0");
-assert.equal(lock.version, "1.1.0");
-assert.equal(lock.packages[""].version, "1.1.0");
+assert.equal(packageJson.version, "1.3.0");
+assert.equal(lock.version, "1.3.0");
+assert.equal(lock.packages[""].version, "1.3.0");
 
 assert.ok(compactIndex.includes(`<link rel="canonical" href="${SITE_URL}" />`));
 assert.ok(compactIndex.includes(`<meta property="og:url" content="${SITE_URL}" />`));

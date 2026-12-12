@@ -2,6 +2,12 @@
 
 All notable changes to the public portfolio are recorded here.
 
+## 1.3.0 — 2026-12-12
+
+- Brought the introductory photograph and teaching credentials together in the first view.
+- Added a bilingual goal selector and program recommendations.
+- Serve the display and body fonts locally, with their licenses.
+
 ## 1.1.0 — 2026-07-18
 
 ### Added
