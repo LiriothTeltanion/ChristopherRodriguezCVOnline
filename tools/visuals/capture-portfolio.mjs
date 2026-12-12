@@ -118,6 +118,25 @@ async function setViewport(page, width, height, mobile = false) {
 async function navigate(page, url) {
   await page.command("Page.navigate", { url });
   await waitForApp(page);
+  await waitForMedia(page);
+}
+
+async function waitForMedia(page) {
+  await page.command("Runtime.evaluate", {
+    // Lazy images below the fold never load in a fixed viewport, so only eager images are awaited,
+    // with a timeout so a slow asset cannot hang the capture.
+    expression: `Promise.race([
+      Promise.all([
+        document.fonts.ready,
+        ...Array.from(document.images)
+          .filter((img) => img.loading !== "lazy")
+          .map((img) => (img.complete ? null : new Promise((resolve) => { img.onload = img.onerror = resolve; }))),
+      ]),
+      new Promise((resolve) => setTimeout(resolve, 8000)),
+    ]).then(() => true)`,
+    awaitPromise: true,
+  });
+  await sleep(600);
 }
 
 async function screenshot(page, relativePath, format = "jpeg", quality = 86) {
@@ -142,30 +161,65 @@ function buildTour() {
   <title id="title">Christopher Rodríguez bilingual portfolio tour</title>
   <desc id="desc">A brief three-scene tour of the real English desktop hero, current teaching roles and Spanish mobile interface. Reduced-motion readers see the first scene without animation.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071414"/><stop offset="1" stop-color="#123a36"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#061f40"/><stop offset="1" stop-color="#0a3161"/></linearGradient>
     <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000" flood-opacity=".35"/></filter>
   </defs>
   <style>
     .frame{opacity:0;animation:scene 12s ease-in-out infinite}.frame.two{animation-delay:-8s}.frame.three{animation-delay:-4s}
-    .label{font:700 20px system-ui,Segoe UI,sans-serif;letter-spacing:2px;fill:#99f6e4}.title{font:800 34px system-ui,Segoe UI,sans-serif;fill:#f0fdfa}
+    .label{font:700 20px system-ui,Segoe UI,sans-serif;letter-spacing:2px;fill:#ff8a96}.title{font:800 34px Georgia,serif;fill:#fbfaf6}
     @keyframes scene{0%,29%{opacity:1}33%,100%{opacity:0}}
     @media (prefers-reduced-motion:reduce){.frame{animation:none!important;opacity:0}.frame.one{opacity:1}}
   </style>
   <rect width="1200" height="750" rx="28" fill="url(#bg)"/>
   <g class="frame one"><text x="54" y="48" class="label">ENGLISH · DESKTOP</text><image href="${desktop}" x="44" y="72" width="1112" height="634" preserveAspectRatio="xMidYMid slice" filter="url(#shadow)"/></g>
   <g class="frame two"><text x="54" y="48" class="label">CURRENT TEACHING · VERIFIED CONTENT STATES</text><image href="${teaching}" x="44" y="72" width="1112" height="634" preserveAspectRatio="xMidYMid slice" filter="url(#shadow)"/></g>
-  <g class="frame three"><text x="54" y="88" class="label">ESPAÑOL · MOBILE</text><text x="54" y="132" class="title">Una experiencia bilingüe y accesible</text><text x="54" y="176" fill="#b9d8d2" font-family="system-ui,Segoe UI,sans-serif" font-size="22">Preferencias persistentes · navegación clara · movimiento reducido</text><image href="${mobile}" x="720" y="42" width="410" height="666" preserveAspectRatio="xMidYMid slice" filter="url(#shadow)"/></g>
+  <g class="frame three"><text x="54" y="88" class="label">ESPAÑOL · MOBILE</text><text x="54" y="132" class="title">Una experiencia bilingüe y accesible</text><text x="54" y="176" fill="#c9d6ea" font-family="system-ui,Segoe UI,sans-serif" font-size="22">Preferencias persistentes · navegación clara · movimiento reducido</text><image href="${mobile}" x="720" y="42" width="410" height="666" preserveAspectRatio="xMidYMid slice" filter="url(#shadow)"/></g>
 </svg>\n`;
   writeFileSync(path.join(OUTPUT, "portfolio-tour.svg"), svg);
 }
 
-function socialPreviewHtml() {
+// Social card in the "Liberty classroom" palette. It is rendered inside the running app so the
+// self-hosted Fraunces and Inter fonts are available.
+function socialPreviewMarkup() {
   const desktop = imageData("public/images/portfolio-desktop.jpg", "image/jpeg");
-  return `<!doctype html><html><head><meta charset="utf-8"><style>
-    *{box-sizing:border-box}html,body{margin:0;width:1280px;height:640px;overflow:hidden}body{font-family:Inter,Segoe UI,Arial,sans-serif;color:#f0fdfa;background:radial-gradient(circle at 78% 18%,#155e55 0,transparent 31%),linear-gradient(135deg,#061313,#0c2926 62%,#123a36)}
-    .frame{position:absolute;inset:30px;border:1px solid #2dd4bf55;border-radius:30px;overflow:hidden}.rail{position:absolute;left:0;top:0;bottom:0;width:8px;background:linear-gradient(#5eead4,#14b8a6)}
-    .copy{position:absolute;left:66px;top:66px;width:550px}.eyebrow{display:inline-flex;padding:10px 17px;border:1px solid #5eead466;border-radius:999px;color:#99f6e4;font-weight:800;letter-spacing:2px;font-size:16px}.copy h1{font-size:58px;line-height:1.02;margin:30px 0 14px;letter-spacing:-2px}.role{font-size:28px;color:#5eead4;font-weight:750;line-height:1.25}.summary{font-size:21px;line-height:1.45;color:#c1ddd8;margin-top:23px}.chips{display:flex;gap:12px;margin-top:30px}.chip{padding:10px 15px;border:1px solid #5eead466;border-radius:999px;font-size:16px;font-weight:700;color:#d8f6f1}.browser{position:absolute;right:-35px;top:78px;width:630px;height:438px;border:2px solid #5eead4;border-radius:22px;background:#071414;box-shadow:0 28px 80px #0009;overflow:hidden;transform:rotate(-1.3deg)}.bar{height:38px;background:#102826;display:flex;align-items:center;gap:8px;padding:0 15px}.dot{width:10px;height:10px;border-radius:50%;background:#2dd4bf}.bar .dot:nth-child(2){background:#fbbf24}.bar .dot:nth-child(3){background:#60a5fa}.browser img{width:100%;height:400px;object-fit:cover;object-position:top}.footer{position:absolute;left:67px;bottom:42px;color:#79aaa2;font-size:14px;letter-spacing:1.5px;text-transform:uppercase}
-  </style></head><body><div class="frame"><div class="rail"></div><section class="copy"><div class="eyebrow">BILINGUAL EDUCATOR PORTFOLIO</div><h1>Christopher<br>Rodríguez</h1><div class="role">English Educator · ESL Specialist<br>Curriculum Designer</div><div class="summary">Real teaching experience presented through an accessible English and Spanish interface.</div><div class="chips"><span class="chip">EN + ES</span><span class="chip">React + TypeScript</span><span class="chip">Accessible UX</span></div></section><div class="browser"><div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div><img src="${desktop}" alt=""></div><div class="footer">LiriothTeltanion / ChristopherRodriguezCVOnline</div></div></body></html>`;
+  const css = `
+    html,body{margin:0!important;width:1280px!important;height:640px!important;overflow:hidden!important;background:#fbfaf6!important}
+    .og{position:fixed;inset:0;z-index:2147483647;box-sizing:border-box;font-family:"Inter Variable",Inter,"Segoe UI",sans-serif;color:#0a1f3d;background:radial-gradient(circle at 82% 30%,#e7ecf5 0,transparent 42%),linear-gradient(135deg,#fbfaf6,#f2efe6)}
+    .og *{box-sizing:border-box}
+    .og .ribbon{position:absolute;left:0;right:0;top:0;height:12px;background:linear-gradient(90deg,#0a3161 0 42%,#fbfaf6 42% 43%,#b22234 43% 100%)}
+    .og .copy{position:absolute;left:72px;top:74px;width:560px}
+    .og .eyebrow{display:inline-flex;gap:10px;align-items:center;padding:10px 18px;border-radius:999px;background:#0a3161;color:#fbfaf6;font-weight:800;letter-spacing:2.4px;font-size:15px}
+    .og .eyebrow b{color:#ff8a96}
+    .og h1{font-family:"Fraunces Variable",Fraunces,Georgia,serif;font-size:66px;line-height:1;margin:30px 0 16px;letter-spacing:-1.5px;color:#0a1f3d;font-weight:700}
+    .og .role{font-family:"Fraunces Variable",Fraunces,Georgia,serif;font-style:italic;font-size:29px;color:#b22234;font-weight:600}
+    .og .rule{width:120px;height:5px;margin:22px 0;background:linear-gradient(90deg,#b22234 0 60%,#0a3161 60% 100%);border-radius:3px}
+    .og .summary{font-size:21px;line-height:1.45;color:#33435e;margin:0}
+    .og .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+    .og .chip{padding:9px 15px;border:1.5px solid #0a316133;border-radius:999px;font-size:15px;font-weight:700;color:#0a3161;background:#fff}
+    .og .browser{position:absolute;right:-40px;top:96px;width:640px;height:430px;border:3px solid #0a3161;border-radius:22px;background:#0a1f3d;box-shadow:0 30px 80px #0a1f3d55;overflow:hidden;transform:rotate(-1.5deg)}
+    .og .bar{height:36px;background:#0a3161;display:flex;align-items:center;gap:8px;padding:0 15px}
+    .og .dot{width:10px;height:10px;border-radius:50%;background:#b22234}.og .dot:nth-child(2){background:#fbfaf6}.og .dot:nth-child(3){background:#7cc4fa}
+    .og .browser img{display:block;width:100%;height:394px;object-fit:cover;object-position:top}
+    .og .footer{position:absolute;left:73px;bottom:40px;color:#5b6b85;font-size:15px;letter-spacing:1.2px}`;
+  const html = `<div class="og"><div class="ribbon"></div><section class="copy"><div class="eyebrow"><b>★</b>ENGLISH EDUCATOR PORTFOLIO</div><h1>Christopher<br>Rodríguez</h1><div class="role">English Educator · ESL Specialist</div><div class="rule"></div><p class="summary">Practical English education shaped by 28 years of experience, in English and Spanish.</p><div class="chips"><span class="chip">Conversational Bootcamp</span><span class="chip">Executive Voice Bootcamp</span><span class="chip">EN + ES</span></div></section><div class="browser"><div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div><img src="${desktop}" alt=""></div><div class="footer">liriothteltanion.github.io/ChristopherRodriguezCVOnline</div></div>`;
+  return { css, html };
+}
+
+// Edge starts through a short-lived launcher, so killing the spawned PID can leave the real
+// browser running and holding the debug port. Ask the browser itself to exit first.
+async function closeBrowser() {
+  try {
+    const version = await (await fetch(`http://127.0.0.1:${DEBUG_PORT}/json/version`)).json();
+    const socket = new WebSocket(version.webSocketDebuggerUrl);
+    await new Promise((resolve, reject) => {
+      socket.addEventListener("open", resolve, { once: true });
+      socket.addEventListener("error", reject, { once: true });
+    });
+    socket.send(JSON.stringify({ id: 1, method: "Browser.close" }));
+    await sleep(1000);
+  } catch {
+    // The browser is already gone.
+  }
 }
 
 mkdirSync(OUTPUT, { recursive: true });
@@ -203,7 +257,7 @@ try {
   await page.command("Page.enable");
   await page.command("Runtime.enable");
   const initialPreferencesScript = await page.command("Page.addScriptToEvaluateOnNewDocument", {
-    source: `try { localStorage.setItem('cr-language','en'); localStorage.setItem('cr-theme','dark'); localStorage.setItem('cr-color-theme','teal'); } catch {}`,
+    source: `try { localStorage.setItem('cr-language','en'); localStorage.setItem('cr-theme','light'); localStorage.setItem('cr-color-theme','liberty'); } catch {}`,
   });
 
   await setViewport(page, 1440, 900);
@@ -214,7 +268,7 @@ try {
     expression:
       "document.querySelector('#current-teaching')?.scrollIntoView({block:'start'}); true",
   });
-  await sleep(500);
+  await sleep(1800);
   await screenshot(page, "public/images/portfolio-current-teaching.jpg");
 
   await page.command("Runtime.evaluate", {
@@ -232,8 +286,19 @@ try {
   buildTour();
 
   await setViewport(page, 1280, 640);
-  const socialDataUrl = `data:text/html;base64,${Buffer.from(socialPreviewHtml()).toString("base64")}`;
-  await page.command("Page.navigate", { url: socialDataUrl });
+  await navigate(page, BASE_URL);
+  const card = socialPreviewMarkup();
+  await page.command("Runtime.evaluate", {
+    expression: `(() => {
+      const style = document.createElement("style");
+      style.textContent = ${JSON.stringify(card.css)};
+      document.head.appendChild(style);
+      document.body.innerHTML = ${JSON.stringify(card.html)};
+      window.scrollTo(0, 0);
+      return document.fonts.ready.then(() => document.querySelector(".og img").decode()).then(() => true);
+    })()`,
+    awaitPromise: true,
+  });
   await sleep(500);
   await screenshot(page, "public/images/christopher-portfolio-social-preview.png", "png");
 
@@ -245,6 +310,7 @@ try {
   }
   console.log(`✅ Real portfolio visuals captured · social preview ${socialBytes} bytes`);
 } finally {
+  await closeBrowser();
   page?.close();
   await stopProcessTree(browser);
   await stopProcessTree(vite);

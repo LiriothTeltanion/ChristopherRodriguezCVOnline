@@ -1,3 +1,4 @@
+import ProgramFinder from "./ProgramFinder";
 import { ArrowUpRight, Check, Mail, MessageCircle } from "lucide-react";
 import { LinkedinIcon } from "./icons/BrandIcons";
 import { useApp } from "../context/AppContext";
@@ -28,6 +29,7 @@ export default function StartLearningSection() {
       aria-labelledby="start-learning-title"
     >
       <div className="container-page">
+        <ProgramFinder />
         {/* Programs */}
         <SectionHeading
           id="programs-title"

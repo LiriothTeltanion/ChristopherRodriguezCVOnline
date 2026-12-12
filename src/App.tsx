@@ -77,13 +77,13 @@ function AppShell() {
       <Header />
       <main id="main-content">
         <Hero />
+        <StartLearningSection />
         <TrustStrip />
         <AboutSection />
         <PhotoBand image="library" eyebrow={bands.library.eyebrow} line={bands.library.line} />
         <CurrentTeachingSection />
         <AudienceSection />
         <MethodSection />
-        <StartLearningSection />
         <MottoMarquee />
         <PortfolioSection />
         <BooksSection />

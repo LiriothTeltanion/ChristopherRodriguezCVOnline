@@ -2,16 +2,24 @@ import { Quote, Radio } from "lucide-react";
 import { useApp } from "../context/AppContext";
 import { institutionNames, testimonials } from "../data/portfolio";
 import { profile } from "../data/profile";
+import { programs } from "../data/programs";
 import { Reveal } from "./Reveal";
 
 /**
- * Social proof that can be checked: the institutions in Christopher's
+ * Social proof that can be checked: the headline figures, the institutions in Christopher's
  * history, his public WhatsApp channel and, once real ones exist, attributed
  * testimonials. The testimonial grid stays hidden while the list is empty.
  */
 export default function TrustStrip() {
   const { t, lang } = useApp();
   const copy = t.premium.depth.trust;
+  const statsCopy = t.premium.depth.heroStats;
+  const stats = [
+    { value: "28+", label: statsCopy.years },
+    { value: "3", label: statsCopy.countries },
+    { value: String(programs.length), label: statsCopy.bootcamps },
+    { value: "A1–C2", label: statsCopy.levels },
+  ];
 
   return (
     <section
@@ -36,6 +44,19 @@ export default function TrustStrip() {
               </li>
             ))}
           </ul>
+        </Reveal>
+
+        <Reveal delay={0.05} className="mt-10">
+          <dl className="mx-auto grid max-w-4xl grid-cols-2 gap-x-6 gap-y-8 text-center sm:grid-cols-4">
+            {stats.map((stat) => (
+              <div key={stat.label} className="flex flex-col-reverse justify-end">
+                <dt className="mt-2 text-sm leading-snug text-[var(--text-muted)]">{stat.label}</dt>
+                <dd className="font-display text-3xl leading-none font-semibold text-[var(--highlight)] sm:text-4xl">
+                  {stat.value}
+                </dd>
+              </div>
+            ))}
+          </dl>
         </Reveal>
 
         <Reveal delay={0.1} className="mt-8 flex justify-center">
