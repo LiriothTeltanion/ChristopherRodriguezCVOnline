@@ -11,7 +11,14 @@ import type { LocalizedText } from "./types";
  * `<id>-900.webp` (16:9) into public/images/editorial and keep the id here.
  */
 export type EditorialImageId =
-  "hero-flag" | "study-desk" | "online-class" | "travel" | "library" | "papers";
+  | "hero-flag"
+  | "study-desk"
+  | "online-class"
+  | "travel"
+  | "library"
+  | "papers"
+  | "cafe"
+  | "credentials";
 
 export type EditorialImage = {
   id: EditorialImageId;
@@ -73,6 +80,24 @@ export const editorialImages: Record<EditorialImageId, EditorialImage> = {
     alt: {
       en: "A stack of lesson plans with a red correction pencil and a folded American flag.",
       es: "Una pila de planes de clase con un lápiz rojo de corrección y una bandera estadounidense doblada.",
+    },
+  },
+  cafe: {
+    id: "cafe",
+    width: 1600,
+    height: 900,
+    alt: {
+      en: "A sunny café counter with two lattes, an open vocabulary notebook, conversation flashcards, headphones and a phone.",
+      es: "La barra soleada de una cafetería con dos lattes, un cuaderno de vocabulario abierto, tarjetas de conversación, audífonos y un teléfono.",
+    },
+  },
+  credentials: {
+    id: "credentials",
+    width: 1600,
+    height: 900,
+    alt: {
+      en: "A framed diploma and a teaching license with a gold seal on a walnut desk, beside a fountain pen, glasses and an American flag pin.",
+      es: "Un diploma enmarcado y una licencia docente con sello dorado sobre un escritorio de nogal, junto a una pluma, unas gafas y un pin de la bandera estadounidense.",
     },
   },
 };

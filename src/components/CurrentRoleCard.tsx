@@ -75,7 +75,7 @@ export function CurrentRoleCard({ role, lang, Icon }: CurrentRoleCardProps) {
         onClick={() => setExpanded((prev) => !prev)}
         aria-expanded={expanded}
         aria-controls={panelId}
-        className="mt-auto inline-flex w-fit items-center gap-1.5 text-sm font-semibold text-[var(--accent)] hover:underline"
+        className="mt-auto inline-flex min-h-6 w-fit items-center gap-1.5 text-sm font-semibold text-[var(--accent)] hover:underline"
       >
         {expanded ? t.currentTeaching.showLess : t.currentTeaching.learnMore}
         <ChevronDown

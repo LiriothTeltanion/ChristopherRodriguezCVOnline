@@ -15,6 +15,8 @@ export const SHOW_UNVERIFIED_METRICS = false;
 
 export const metrics: ProfessionalMetric[] = [
   {
+    // 28 years confirmed by Christopher on 2026-12-11; an older post that
+    // says 25 no longer applies.
     id: "years-experience",
     value: "28+",
     label: {

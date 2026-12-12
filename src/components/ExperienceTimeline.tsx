@@ -5,7 +5,7 @@ import type { ProfessionalRole } from "../data/types";
 import { ExperienceDetails } from "./ExperienceDetails";
 import { SectionHeading } from "./SectionHeading";
 
-/** "2017 – Present", "2018", "2002 – 2003": derived only from the role data. */
+/** "2010 – Present", "2018", "2002 – 2003": derived only from the role data. */
 function yearRange(role: ProfessionalRole, presentLabel: string): string {
   const start = role.startDate?.slice(0, 4) ?? null;
   const end = role.endDate ? role.endDate.slice(0, 4) : role.current ? presentLabel : null;
