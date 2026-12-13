@@ -89,7 +89,7 @@ export const northCarolinaSchools = [
   "Archdale Elementary School",
   "Trindale Elementary School",
   "Hopewell Elementary School",
-  "John Laurence Elementary School",
+  "John R. Lawrence Elementary School",
 ];
 
 export type Audience = {

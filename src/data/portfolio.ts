@@ -65,8 +65,8 @@ export const portfolioCases: PortfolioCase[] = [
     },
     highlights: [
       {
-        en: "Archdale, Trindale, Hopewell and John Laurence elementary schools",
-        es: "Escuelas primarias Archdale, Trindale, Hopewell y John Laurence",
+        en: "Archdale, Trindale, Hopewell and John R. Lawrence elementary schools",
+        es: "Escuelas primarias Archdale, Trindale, Hopewell y John R. Lawrence",
       },
       {
         en: "ESL K‑12 teaching license issued in 2002 for this school year",
