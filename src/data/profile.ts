@@ -60,6 +60,9 @@ export const profile = {
 
   linkedinUrl: "https://www.linkedin.com/in/jack-rodr%C3%ADguez-belandria-601b2816/",
 
+  /** Public Survival English channel, as Christopher shares it on LinkedIn. */
+  whatsappChannelUrl: "https://whatsapp.com/channel/0029Vb8D8uj7j6fzmCSPYa2o",
+
   statusLabel: {
     en: "Currently Active",
     es: "Actualmente Activo",

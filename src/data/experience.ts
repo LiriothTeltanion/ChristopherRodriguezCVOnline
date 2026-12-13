@@ -76,33 +76,34 @@ export const previousExperience: ProfessionalRole[] = [
   {
     id: "fesc",
     role: {
-      en: "English for Business and International Trade Instructor",
-      es: "Instructor de Inglés para Negocios y Comercio Internacional",
+      en: "University English Professor",
+      es: "Profesor Universitario de Inglés",
     },
     organization: "FESC — Formación de Estudios Superiores Comfanorte",
     location: {
-      en: "Colombia",
-      es: "Colombia",
+      en: "Cúcuta, Colombia",
+      es: "Cúcuta, Colombia",
     },
     locationFlag: "co",
+    // 2005, confirmed by Christopher on 2026-12-11 (an older CV said 2015).
     dates: {
-      en: "February 2015 – December 2015",
-      es: "Febrero de 2015 – Diciembre de 2015",
+      en: "2005",
+      es: "2005",
     },
-    startDate: "2015-02",
-    endDate: "2015-12",
+    startDate: "2005",
+    endDate: "2005",
     current: false,
     founder: false,
     displayOrder: 3,
     shortDescription: {
-      en: "Christopher taught English for Business and International Trade at FESC.",
-      es: "Christopher enseñó inglés para Negocios y Comercio Internacional en FESC.",
+      en: "In 2005 Christopher spent a year as a university English professor at FESC in Cúcuta, after teaching at several English academies in Colombia.",
+      es: "En 2005 Christopher fue durante un año profesor universitario de inglés en la FESC de Cúcuta, tras enseñar en varias academias de inglés en Colombia.",
     },
     fullDescription: {
-      en: "At FESC (Formación de Estudios Superiores Comfanorte), Christopher taught English for Business and International Trade, an early step in the professionally oriented English instruction he continues today through Survival English.",
-      es: "En FESC (Formación de Estudios Superiores Comfanorte), Christopher enseñó inglés para Negocios y Comercio Internacional, una etapa inicial de la enseñanza de inglés orientada al ámbito profesional que continúa hoy a través de Survival English.",
+      en: "In Colombia, Christopher taught at several English academies and, in 2005, spent a year as a university English professor at FESC (Formación de Estudios Superiores Comfanorte) in Cúcuta, where he taught English for Business and International Trade, an early step in the professionally oriented English instruction he continues today through Survival English.",
+      es: "En Colombia, Christopher enseñó en varias academias de inglés y, en 2005, fue durante un año profesor universitario de inglés en la FESC (Formación de Estudios Superiores Comfanorte) de Cúcuta, donde enseñó inglés para Negocios y Comercio Internacional, una etapa inicial de la enseñanza de inglés orientada al ámbito profesional que continúa hoy a través de Survival English.",
     },
-    verification: ["cvReported"],
+    verification: ["userConfirmed", "cvReported"],
   },
   {
     id: "randolph-county-schools",
@@ -126,13 +127,13 @@ export const previousExperience: ProfessionalRole[] = [
     founder: false,
     displayOrder: 4,
     shortDescription: {
-      en: "Christopher taught English as a Second Language in elementary schools within Randolph County Schools, North Carolina.",
-      es: "Christopher enseñó inglés como segunda lengua en escuelas primarias de Randolph County Schools, Carolina del Norte.",
+      en: "For one year, Christopher taught English as a Second Language in four elementary schools of Randolph County Schools, North Carolina, as a state-certified ESL teacher.",
+      es: "Durante un año, Christopher enseñó inglés como segunda lengua en cuatro escuelas primarias de Randolph County Schools, Carolina del Norte, como profesor de ESL certificado por el estado.",
     },
     fullDescription: {
-      en: "Early in his career, Christopher taught English as a Second Language in elementary schools within Randolph County Schools in North Carolina, under the ESL teaching licensure issued through the North Carolina Board of Education.",
-      es: "Al inicio de su carrera, Christopher enseñó inglés como segunda lengua en escuelas primarias de Randolph County Schools, en Carolina del Norte, bajo la licencia de enseñanza de ESL emitida por el Consejo de Educación de Carolina del Norte.",
+      en: "Early in his career, Christopher spent a year (2002 – 2003) teaching English as a Second Language in four elementary schools of Randolph County Schools in North Carolina, certified as an ESL teacher through the K‑12 license issued by the North Carolina State Board of Education in 2002.",
+      es: "Al inicio de su carrera, Christopher dedicó un año (2002 – 2003) a enseñar inglés como segunda lengua en cuatro escuelas primarias de Randolph County Schools, en Carolina del Norte, certificado como profesor de ESL mediante la licencia K‑12 que la Junta Estatal de Educación de Carolina del Norte le expidió en 2002.",
     },
-    verification: ["cvReported"],
+    verification: ["userConfirmed", "cvReported"],
   },
 ];

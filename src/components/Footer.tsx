@@ -65,7 +65,7 @@ export default function Footer() {
           </div>
           <a
             href="#hero"
-            className="text-sm font-semibold text-[var(--text-on-ink)] underline-offset-4 hover:underline"
+            className="inline-flex min-h-6 items-center text-sm font-semibold text-[var(--text-on-ink)] underline-offset-4 hover:underline"
           >
             {t.footer.backToTop} ↑
           </a>

@@ -2,6 +2,13 @@
 
 All notable changes to the public portfolio are recorded here.
 
+## 1.4.0 — 2026-12-13
+
+- Added audience, teaching method, credentials, selected work, books and FAQ sections in English and Spanish.
+- Added two more bootcamps: English for Baristas and Business English.
+- Gave each language its own URL, with hreflang links and course structured data.
+- Aligned career dates with Christopher's confirmation and corrected the name of John R. Lawrence Elementary School.
+
 ## 1.3.0 — 2026-12-12
 
 - Brought the introductory photograph and teaching credentials together in the first view.

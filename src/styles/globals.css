@@ -699,6 +699,114 @@ h2,
   }
 }
 
+/* Portfolio depth layer (2026-12-11) */
+.trust-strip {
+  background: linear-gradient(180deg, var(--bg-elevated) 0%, transparent 100%);
+}
+
+.motto-track {
+  animation: motto-scroll 60s linear infinite;
+}
+
+.motto-marquee:hover .motto-track {
+  animation-play-state: paused;
+}
+
+@keyframes motto-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motto-track {
+    animation: none;
+  }
+}
+
+@media print {
+  .motto-marquee {
+    display: none;
+  }
+}
+
+/* Books layer (2026-12-11): typographic covers, not the real artwork. */
+.book-cover {
+  position: relative;
+  display: flex;
+  aspect-ratio: 2 / 3;
+  width: 100%;
+  max-width: 11rem;
+  margin-inline: auto;
+  overflow: hidden;
+  border-radius: 0.35rem 0.75rem 0.75rem 0.35rem;
+  background:
+    radial-gradient(120% 80% at 20% 0%, rgb(255 255 255 / 0.14), transparent 60%), var(--cover-bg);
+  color: var(--cover-ink);
+  box-shadow:
+    0 18px 30px -12px var(--shadow-color),
+    inset -6px 0 12px rgb(0 0 0 / 0.18);
+  transform: rotate(-2deg);
+  transition: transform 0.4s ease;
+}
+.card:hover .book-cover {
+  transform: rotate(0deg) translateY(-4px);
+}
+.book-cover__spine {
+  width: 0.7rem;
+  flex-shrink: 0;
+  background: linear-gradient(90deg, rgb(0 0 0 / 0.35), rgb(255 255 255 / 0.08));
+}
+.book-cover__frame {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  margin: 0.6rem;
+  padding: 0.9rem 0.6rem;
+  border: 1px solid var(--cover-accent);
+  text-align: center;
+}
+.book-cover__star {
+  color: var(--cover-accent);
+  font-size: 0.9rem;
+}
+.book-cover__title {
+  margin-top: 0.6rem;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  line-height: 1.15;
+}
+.book-cover__rule {
+  width: 2rem;
+  height: 2px;
+  margin: 0.7rem 0;
+  background: var(--cover-accent);
+}
+.book-cover__subtitle {
+  font-size: 0.68rem;
+  font-style: italic;
+  line-height: 1.3;
+  opacity: 0.9;
+}
+.book-cover__author {
+  margin-top: auto;
+  font-size: 0.6rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cover-accent);
+}
+@media (prefers-reduced-motion: reduce) {
+  .book-cover,
+  .card:hover .book-cover {
+    transform: none;
+    transition: none;
+  }
+}
+
 /* Editorial hierarchy and native controls for the program finder. */
 :root {
   --editorial-red: #a32e32;
@@ -1271,3 +1379,9 @@ button {
 @media(max-width:700px){.hybrid-hero{padding-top:40px}.hybrid-hero .hero-layout{grid-template-columns:minmax(0,1fr);gap:28px;padding-bottom:40px}.hybrid-hero .hero-story h1{font-size:48px;max-width:14ch}.hybrid-hero .hero-deck{font-size:22px;max-width:26ch;margin-top:24px}.hybrid-hero .hero-person{font-size:14px}.hybrid-credentials{max-width:420px;width:100%;margin-inline:auto}.hybrid-hero .hero-affiliations{font-size:12px}.hybrid-hero .hero-affiliations a{font-size:17px}.hybrid-backdrop img{object-position:65% center}.hybrid-hero:before{background:linear-gradient(180deg,rgba(5,18,39,.89),rgba(5,18,39,.81) 60%,rgba(5,18,39,.65))}}
 @media(prefers-reduced-motion:reduce){.hybrid-backdrop img{animation:none}}
 .hybrid-hero .hero-affiliations>span{color:#cdd9e8}
+
+/* Keep the hero text links at the 24px minimum target size (WCAG 2.5.8). */
+.hero-chat,
+.hero-discover {
+  min-height: 24px;
+}

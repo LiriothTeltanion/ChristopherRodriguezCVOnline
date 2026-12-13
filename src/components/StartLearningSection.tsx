@@ -4,7 +4,7 @@ import { LinkedinIcon } from "./icons/BrandIcons";
 import { useApp } from "../context/AppContext";
 import { metrics } from "../data/metrics";
 import { profile } from "../data/profile";
-import { programs, programsMotto } from "../data/programs";
+import { programs } from "../data/programs";
 import { servicesAvailabilityNote } from "../data/services";
 import { EditorialImage } from "./EditorialImage";
 import { Reveal } from "./Reveal";
@@ -52,11 +52,18 @@ export default function StartLearningSection() {
                     <h3 className="font-display text-2xl font-semibold text-[var(--text)] sm:text-[1.7rem]">
                       {program.name}
                     </h3>
-                    <span className="tag shrink-0 font-semibold">
-                      <span className="sr-only">{programsCopy.levelsLabel}: </span>
-                      {program.levels}
-                    </span>
+                    {program.levels ? (
+                      <span className="tag shrink-0 font-semibold">
+                        <span className="sr-only">{programsCopy.levelsLabel}: </span>
+                        {program.levels}
+                      </span>
+                    ) : null}
                   </div>
+                  {program.motto ? (
+                    <p className="mt-2 font-display text-base font-semibold text-[var(--highlight)] italic">
+                      {program.motto}
+                    </p>
+                  ) : null}
                   <p className="mt-4 leading-relaxed text-[var(--text-muted)]">
                     {program.tagline[lang]}
                   </p>
@@ -110,9 +117,6 @@ export default function StartLearningSection() {
             );
           })}
         </div>
-        <p className="mt-6 text-center font-display text-lg font-semibold tracking-wide text-[var(--highlight)] italic">
-          {programsMotto}
-        </p>
 
         {/* Start learning */}
         <div className="mt-24 grid items-center gap-12 lg:grid-cols-[1fr_1fr] lg:gap-16">

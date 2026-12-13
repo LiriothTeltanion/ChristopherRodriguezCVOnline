@@ -64,7 +64,7 @@ export const translations = {
         "His professional journey includes teaching in primary schools, secondary education, university programs, adult education, online learning environments, and professional training contexts.",
         "He has worked with learners and educational institutions connected to Venezuela, Colombia, and the United States.",
         "Christopher currently teaches English online at IMMERSION, an American online English school associated with New York. He also remains active at Universidad Nacional Experimental del Táchira through its Continuing Education Division, where he works with adult learners in Level 4 English.",
-        "Alongside his institutional teaching roles, he continues leading Survival English, the educational venture he founded in 2017. Through Survival English, he creates practical language programs, intensive bootcamps, and specialized training connected to Business English, logistics, shipping and receiving, workplace communication, and real professional situations.",
+        "Alongside his institutional teaching roles, he continues leading Survival English, the educational venture he founded around 2010. Through Survival English, he creates practical language programs, intensive bootcamps, and specialized training connected to Business English, logistics, shipping and receiving, workplace communication, and real professional situations.",
         "Christopher holds a Bachelor of Arts in Education with a specialization in English from Universidad de Los Andes. His professional background also includes ESL teaching licensure issued through the North Carolina Board of Education.",
         "Earlier in his career, he taught English as a Second Language in elementary schools within Randolph County Schools in North Carolina. He has also worked in online education in Colombia, secondary education at Colegio Calasanz, and English for Business and International Trade at FESC.",
         "His teaching philosophy emphasizes communication, immersion, participation, practical application, individualized guidance, and student confidence.",
@@ -74,7 +74,7 @@ export const translations = {
         "Christopher Rodríguez is an English educator and ESL specialist with 28 years of experience. He currently teaches through IMMERSION and UNET while leading Survival English, his independent professional English training venture.",
       mediumBio: [
         "Christopher Rodríguez is an English educator, ESL specialist, curriculum designer, and published author with 28 years of professional experience.",
-        "He currently teaches English online at IMMERSION, works with adult learners through the Continuing Education Division of UNET, and continues developing practical and professionally oriented programs through Survival English, the educational venture he founded in 2017.",
+        "He currently teaches English online at IMMERSION, works with adult learners through the Continuing Education Division of UNET, and continues developing practical and professionally oriented programs through Survival English, the educational venture he founded around 2010.",
         "His experience includes primary, secondary, university, adult, corporate, and online education across Venezuela, Colombia, and the United States.",
       ],
       publicationsTitle: "Published Works",
@@ -133,7 +133,7 @@ export const translations = {
         },
         colombia: {
           name: "Colombia",
-          items: ["Active English", "FESC"],
+          items: ["Active English", "FESC, Cúcuta (2005)", "Several English academies"],
         },
         unitedStates: {
           name: "United States",
@@ -209,7 +209,7 @@ export const translations = {
         eyebrow: "English programs",
         title: "Choose the program that fits your goals",
         intro:
-          "Two online programs designed by Christopher to help learners communicate confidently in real-life, academic and professional situations.",
+          "Four online bootcamps designed by Christopher to help learners communicate confidently in real-life, academic and professional situations.",
         levelsLabel: "Levels",
         formatLabel: "Format",
         areasLabel: "Focus areas",
@@ -228,6 +228,73 @@ export const translations = {
         papers: {
           eyebrow: "Lessons with a purpose",
           line: "English connected to real situations: work, study, travel and everyday conversation.",
+        },
+      },
+      depth: {
+        heroStats: {
+          years: "years teaching English",
+          countries: "countries: Venezuela, Colombia, USA",
+          bootcamps: "online bootcamps",
+          levels: "every level, beginner to proficiency",
+        },
+        portfolio: {
+          eyebrow: "Selected work",
+          title: "A teaching career built in three countries",
+          intro:
+            "From public schools in North Carolina to university classrooms and his own online bootcamps: the projects that shaped how Christopher teaches today.",
+          sourceNote:
+            "Based on Christopher's LinkedIn profile and posts, reviewed on December 11, 2026.",
+        },
+        books: {
+          eyebrow: "Published author",
+          title: "Books by Christopher on Amazon",
+          intro:
+            "Short reads in English, written by Christopher and published on Amazon in paperback and Kindle editions.",
+          published: "Published in",
+          pages: "pages",
+          paperback: "Paperback on Amazon",
+          kindle: "Kindle edition",
+          newTab: "opens Amazon in a new tab",
+          coverNote: "Cover illustrations made for this page; the original covers are on Amazon.",
+        },
+        trust: {
+          title: "Institutions and programs in his career",
+          channelCta: "Follow the Survival English channel on WhatsApp",
+        },
+        audience: {
+          eyebrow: "Who it is for",
+          title: "English for the life you are building",
+          intro:
+            "Christopher's bootcamps are written for real people with real goals: a new job, a new country, a better position or a trip that matters.",
+        },
+        method: {
+          eyebrow: "How the lessons work",
+          title: "A clear method, from first assessment to fluent conversation",
+          intro:
+            "Every program follows the same six-step approach, so learners always know where they are and what comes next.",
+          levelsTitle: "Every level, A1 to C2",
+          levelsNote: "Levels follow the Common European Framework of Reference (CEFR).",
+        },
+        credentials: {
+          eyebrow: "Credentials",
+          title: "Trained, licensed and bilingual",
+          intro:
+            "A university degree in education, a North Carolina teaching license and decades of work in two languages stand behind every lesson.",
+          degree: "University degree",
+          license: "Teaching license",
+          languagesTitle: "Languages",
+          beyondTitle: "Beyond the classroom",
+          ncSchoolsTitle: "North Carolina elementary schools where he taught ESL",
+          followersLabel: "followers on LinkedIn",
+          connectionsLabel: "professional connections",
+          reviewedOn: "As shown on his LinkedIn profile on",
+        },
+        faq: {
+          eyebrow: "Questions",
+          title: "Frequently asked questions",
+          intro: "Short answers to what new students usually ask before their first class.",
+          moreTitle: "Still have a question?",
+          moreText: "Christopher answers personally on WhatsApp, by email and on LinkedIn.",
         },
       },
       startLearning: {
@@ -331,7 +398,7 @@ export const translations = {
         "Su trayectoria profesional incluye educación primaria, secundaria, universitaria, formación de adultos, entornos de aprendizaje en línea y programas de capacitación profesional.",
         "Ha trabajado con estudiantes e instituciones educativas vinculadas a Venezuela, Colombia y Estados Unidos.",
         "Actualmente enseña inglés en línea en IMMERSION, una escuela estadounidense de inglés en línea asociada con Nueva York. También continúa activo en la Universidad Nacional Experimental del Táchira mediante su Decanato de Formación Permanente, donde trabaja con estudiantes adultos de Inglés Nivel 4.",
-        "Junto con sus funciones institucionales, continúa dirigiendo Survival English, el emprendimiento educativo que fundó en 2017. Mediante Survival English, crea programas prácticos de idiomas, bootcamps intensivos y formación especializada relacionada con inglés empresarial, logística, envíos y recepción, comunicación laboral y situaciones profesionales reales.",
+        "Junto con sus funciones institucionales, continúa dirigiendo Survival English, el emprendimiento educativo que fundó hacia 2010. Mediante Survival English, crea programas prácticos de idiomas, bootcamps intensivos y formación especializada relacionada con inglés empresarial, logística, envíos y recepción, comunicación laboral y situaciones profesionales reales.",
         "Christopher es Licenciado en Educación con especialización en Inglés por la Universidad de Los Andes. Su trayectoria profesional también incluye una licencia para la enseñanza de ESL emitida por el Consejo de Educación de Carolina del Norte.",
         "Durante una etapa anterior de su carrera, enseñó inglés como segunda lengua en escuelas primarias pertenecientes a Randolph County Schools, en Carolina del Norte. También ha trabajado en educación virtual en Colombia, educación secundaria en el Colegio Calasanz e inglés para Negocios y Comercio Internacional en FESC.",
         "Su filosofía docente enfatiza la comunicación, la inmersión, la participación, la aplicación práctica, la orientación individualizada y la confianza del estudiante.",
@@ -341,7 +408,7 @@ export const translations = {
         "Christopher Rodríguez es educador de inglés y especialista en ESL con 28 años de experiencia. Actualmente enseña mediante IMMERSION y la UNET mientras dirige Survival English, su emprendimiento independiente de capacitación profesional en inglés.",
       mediumBio: [
         "Christopher Rodríguez es educador de inglés, especialista en ESL, diseñador curricular y autor publicado, con 28 años de experiencia profesional.",
-        "Actualmente enseña inglés en línea en IMMERSION, trabaja con estudiantes adultos mediante el Decanato de Formación Permanente de la UNET y continúa desarrollando programas prácticos orientados al entorno profesional a través de Survival English, el emprendimiento educativo que fundó en 2017.",
+        "Actualmente enseña inglés en línea en IMMERSION, trabaja con estudiantes adultos mediante el Decanato de Formación Permanente de la UNET y continúa desarrollando programas prácticos orientados al entorno profesional a través de Survival English, el emprendimiento educativo que fundó hacia 2010.",
         "Su experiencia abarca educación primaria, secundaria, universitaria, de adultos, corporativa y virtual en Venezuela, Colombia y Estados Unidos.",
       ],
       publicationsTitle: "Obras Publicadas",
@@ -403,7 +470,7 @@ export const translations = {
         },
         colombia: {
           name: "Colombia",
-          items: ["Active English", "FESC"],
+          items: ["Active English", "FESC, Cúcuta (2005)", "Varias academias de inglés"],
         },
         unitedStates: {
           name: "Estados Unidos",
@@ -480,7 +547,7 @@ export const translations = {
         eyebrow: "Programas de inglés",
         title: "Elige el programa que encaja con tus metas",
         intro:
-          "Dos programas en línea diseñados por Christopher para ayudarte a comunicarte con seguridad en situaciones reales, académicas y profesionales.",
+          "Cuatro bootcamps en línea diseñados por Christopher para ayudarte a comunicarte con seguridad en situaciones reales, académicas y profesionales.",
         levelsLabel: "Niveles",
         formatLabel: "Modalidad",
         areasLabel: "Áreas de enfoque",
@@ -499,6 +566,75 @@ export const translations = {
         papers: {
           eyebrow: "Clases con propósito",
           line: "Inglés conectado con situaciones reales: trabajo, estudios, viajes y conversación cotidiana.",
+        },
+      },
+      depth: {
+        heroStats: {
+          years: "años enseñando inglés",
+          countries: "países: Venezuela, Colombia, EE. UU.",
+          bootcamps: "bootcamps en línea",
+          levels: "todos los niveles, de principiante a dominio",
+        },
+        portfolio: {
+          eyebrow: "Trabajo destacado",
+          title: "Una trayectoria docente construida en tres países",
+          intro:
+            "De las escuelas públicas de Carolina del Norte a las aulas universitarias y sus propios bootcamps en línea: los proyectos que formaron la manera en que Christopher enseña hoy.",
+          sourceNote:
+            "Basado en el perfil y las publicaciones de LinkedIn de Christopher, revisados el 11 de diciembre de 2026.",
+        },
+        books: {
+          eyebrow: "Autor publicado",
+          title: "Libros de Christopher en Amazon",
+          intro:
+            "Lecturas breves en inglés, escritas por Christopher y publicadas en Amazon en tapa blanda y Kindle.",
+          published: "Publicado en",
+          pages: "páginas",
+          paperback: "Tapa blanda en Amazon",
+          kindle: "Edición Kindle",
+          newTab: "abre Amazon en una pestaña nueva",
+          coverNote:
+            "Portadas ilustrativas hechas para esta página; las originales están en Amazon.",
+        },
+        trust: {
+          title: "Instituciones y programas de su trayectoria",
+          channelCta: "Sigue el canal de Survival English en WhatsApp",
+        },
+        audience: {
+          eyebrow: "Para quién es",
+          title: "Inglés para la vida que estás construyendo",
+          intro:
+            "Los bootcamps de Christopher están pensados para personas reales con metas reales: un nuevo trabajo, un nuevo país, un mejor puesto o un viaje importante.",
+        },
+        method: {
+          eyebrow: "Cómo son las clases",
+          title: "Un método claro, de la primera evaluación a la conversación fluida",
+          intro:
+            "Todos los programas siguen el mismo enfoque de seis pasos, para que cada estudiante sepa siempre dónde está y qué viene después.",
+          levelsTitle: "Todos los niveles, de A1 a C2",
+          levelsNote: "Los niveles siguen el Marco Común Europeo de Referencia (MCER).",
+        },
+        credentials: {
+          eyebrow: "Credenciales",
+          title: "Formado, certificado y bilingüe",
+          intro:
+            "Un título universitario en educación, una licencia docente de Carolina del Norte y décadas de trabajo en dos idiomas respaldan cada clase.",
+          degree: "Título universitario",
+          license: "Licencia docente",
+          languagesTitle: "Idiomas",
+          beyondTitle: "Más allá del aula",
+          ncSchoolsTitle: "Escuelas primarias de Carolina del Norte donde enseñó ESL",
+          followersLabel: "seguidores en LinkedIn",
+          connectionsLabel: "contactos profesionales",
+          reviewedOn: "Según su perfil de LinkedIn al",
+        },
+        faq: {
+          eyebrow: "Preguntas",
+          title: "Preguntas frecuentes",
+          intro:
+            "Respuestas breves a lo que suelen preguntar los nuevos estudiantes antes de su primera clase.",
+          moreTitle: "¿Te queda alguna duda?",
+          moreText: "Christopher responde personalmente por WhatsApp, por correo y en LinkedIn.",
         },
       },
       startLearning: {

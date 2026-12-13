@@ -1,5 +1,13 @@
 import type { LocalizedText } from "./types";
 
+export const SITE_URL = "https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/";
+
+/** Each language has its own URL: English at the root, Spanish at ?lang=es. */
+export const languageUrls = {
+  en: SITE_URL,
+  es: `${SITE_URL}?lang=es`,
+} as const;
+
 export const seo: {
   pageTitle: LocalizedText;
   metaDescription: LocalizedText;
@@ -7,16 +15,16 @@ export const seo: {
   keywords: { en: string[]; es: string[] };
 } = {
   pageTitle: {
-    en: "Christopher Rodríguez | English Teacher, ESL Specialist and Curriculum Designer",
-    es: "Christopher Rodríguez | Profesor de Inglés, Especialista en ESL y Diseñador Curricular",
+    en: "Christopher Rodríguez | Online English Teacher & ESL Coach",
+    es: "Christopher Rodríguez | Profesor de Inglés en Línea y Coach",
   },
   metaDescription: {
-    en: "Professional portfolio of Christopher Rodríguez, an English educator and ESL specialist with 28 years of experience. Currently teaching online through IMMERSION, working with adult learners at UNET and leading Survival English.",
-    es: "Portafolio profesional de Christopher Rodríguez, educador de inglés y especialista en ESL con 28 años de experiencia. Actualmente enseña mediante IMMERSION, trabaja con estudiantes adultos en la UNET y dirige Survival English.",
+    en: "English educator and ESL specialist with 28+ years in Venezuela, Colombia and the USA. Online bootcamps on Google Meet for every level, A1 to C2.",
+    es: "Profesor de inglés y especialista en ESL con 28+ años en Venezuela, Colombia y EE. UU. Bootcamps en línea por Google Meet, de A1 a C2.",
   },
   ogDescription: {
-    en: "Discover Christopher Rodríguez's experience in online English education, university continuing education, Business English, English for logistics, curriculum design and professional language training.",
-    es: "Conoce la experiencia de Christopher Rodríguez en enseñanza de inglés en línea, formación universitaria continua, inglés empresarial, inglés para logística, diseño curricular y capacitación lingüística profesional.",
+    en: "Four online English bootcamps (Conversational, Executive Voice, English for Baristas and Business English) taught by Christopher Rodríguez, ESL specialist with 28+ years of experience.",
+    es: "Cuatro bootcamps de inglés en línea (Conversational, Executive Voice, English for Baristas y Business English) con Christopher Rodríguez, especialista en ESL con más de 28 años de experiencia.",
   },
   keywords: {
     en: [
@@ -32,6 +40,9 @@ export const seo: {
       "English for shipping and receiving",
       "English curriculum designer",
       "Adult English education",
+      "Online English bootcamp",
+      "English for baristas",
+      "Conversational English A1 to C2",
     ],
     es: [
       "Profesor de inglés en línea",
@@ -40,6 +51,10 @@ export const seo: {
       "Inglés para logística",
       "Enseñanza de ESL",
       "Capacitación profesional en inglés",
+      "Bootcamp de inglés en línea",
+      "Inglés para baristas",
+      "Inglés conversacional A1 a C2",
+      "Survival English",
     ],
   },
 };
