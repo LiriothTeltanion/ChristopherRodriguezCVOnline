@@ -8,6 +8,19 @@ All notable changes to the public portfolio are recorded here.
 
 - English/Spanish content parity tests (`tests/content-parity.test.mjs`): matching UI translation keys, no empty localized fields, unique record ids and the unverified-metric rule. They run with Node's built-in test runner as part of `npm test`, with no new dependencies.
 
+## 1.4.0 — 2026-12-13
+
+- Added audience, teaching method, credentials, selected work, books and FAQ sections in English and Spanish.
+- Added two more bootcamps: English for Baristas and Business English.
+- Gave each language its own URL, with hreflang links and course structured data.
+- Aligned career dates with Christopher's confirmation and corrected the name of John R. Lawrence Elementary School.
+
+## 1.3.0 — 2026-12-12
+
+- Brought the introductory photograph and teaching credentials together in the first view.
+- Added a bilingual goal selector and program recommendations.
+- Serve the display and body fonts locally, with their licenses.
+
 ## 1.1.0 — 2026-07-18
 
 ### Added

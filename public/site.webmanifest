@@ -7,7 +7,7 @@
   "scope": "/ChristopherRodriguezCVOnline/",
   "display": "standalone",
   "background_color": "#0b1120",
-  "theme_color": "#0f766e",
+  "theme_color": "#0a3161",
   "icons": [
     {
       "src": "./icons/favicon.svg",

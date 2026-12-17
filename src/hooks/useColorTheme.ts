@@ -1,17 +1,17 @@
 import { useCallback, useEffect, useState } from "react";
 
-export type ColorTheme = "teal" | "golden" | "azul";
+export type ColorTheme = "liberty" | "golden" | "azul";
 
 const STORAGE_KEY = "cr-color-theme";
-const VALID: ColorTheme[] = ["teal", "golden", "azul"];
+const VALID: ColorTheme[] = ["liberty", "golden", "azul"];
 
 function detectInitialColorTheme(): ColorTheme {
-  if (typeof window === "undefined") return "teal";
+  if (typeof window === "undefined") return "liberty";
 
   const stored = window.localStorage.getItem(STORAGE_KEY);
   if (stored && VALID.includes(stored as ColorTheme)) return stored as ColorTheme;
 
-  return "teal";
+  return "liberty";
 }
 
 export function useColorTheme() {

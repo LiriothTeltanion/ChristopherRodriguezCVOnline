@@ -2,48 +2,60 @@
 
 Bilingual (English/Spanish) professional portfolio for **Christopher Rodríguez** (Jack Christopher Rodríguez Belandria), an English educator, ESL specialist, curriculum designer and published author. Built as a fully static single-page application with React, TypeScript and Vite.
 
-**Live portfolio:** [liriothteltanion.github.io/ChristopherRodriguezCVOnline](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/) · **Current version:** `1.1.0` · [Changelog](CHANGELOG.md)
+**Live portfolio:** [liriothteltanion.github.io/ChristopherRodriguezCVOnline](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/) · **Current version:** `1.4.0` · [Changelog](CHANGELOG.md)
+
+Version 1.4.0 (released 2026-12-13) opens with a full-width photograph and a three-goal program finder, presents **four online bootcamps**, and adds sections for who the lessons are for, the six-step teaching method, credentials, selected work, books and frequently asked questions. English and Spanish each have their own shareable URL: the bare URL is English and [`?lang=es`](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/?lang=es) is Spanish.
 
 ## Client project at a glance
 
-| | |
-|---|---|
-| **Client need** | One professional site that presents an English educator's three concurrent teaching roles, international experience and services to students and institutions in English and Spanish. |
-| **What I delivered** | Design and build of a bilingual single-page portfolio with light/dark themes, an accent-colour picker, keyboard and screen-reader support, a claim-verification layer for every figure, and GitHub Pages delivery. |
-| **Built with** | React 19, TypeScript, Vite, Tailwind CSS 4, Framer Motion, ESLint and Prettier. |
-| **Content ownership** | Biography, roles and images belong to Christopher Rodríguez; the site code is my work. |
+|                       |                                                                                                                                                                                                                                                                   |
+| --------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Client need**       | One professional site that presents an English educator's three concurrent teaching roles, his programs, international experience and services to students and institutions in English and Spanish.                                                               |
+| **What I delivered**  | Design and build of a bilingual single-page portfolio with a goal-based program finder, light/dark themes, an accent-colour picker, keyboard and screen-reader support, a claim-verification layer for every figure, per-language URLs and GitHub Pages delivery. |
+| **Built with**        | React 19, TypeScript, Vite, Tailwind CSS 4, Framer Motion, self-hosted Fraunces and Inter fonts, ESLint and Prettier.                                                                                                                                             |
+| **Content ownership** | Biography, roles, programs and books belong to Christopher Rodríguez; the site code is my work. Editorial photographs are AI-generated scenes of places and objects and show no real person.                                                                      |
 
+## Screenshots
+
+Taken from the live GitHub Pages site on 2026-12-16 (version 1.4.0) in a cloud Chromium browser: desktop at 1280 px wide, mobile at 500 px wide, with the browser scrollbars cropped. The files live in [`docs/screenshots/2026-12-16/`](docs/screenshots/2026-12-16/).
+
+| English · light theme · desktop                                                                                                                                                                       | Spanish · dark theme · desktop                                                                                                                                                           |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <img src="./docs/screenshots/2026-12-16/desktop-en-light-hero.jpg" alt="English desktop hero in the light theme: headline, Find your program button and the profile card with three current roles" /> | <img src="./docs/screenshots/2026-12-16/desktop-es-dark-hero.jpg" alt="Spanish desktop hero in the dark theme with the same layout and the profile card" />                              |
+| **Program finder · English · desktop**                                                                                                                                                                | **Spanish · dark theme · mobile**                                                                                                                                                        |
+| <img src="./docs/screenshots/2026-12-16/desktop-en-light-program-finder.jpg" alt="Program finder with three learning goals on the left and the matching Conversational Bootcamp card on the right" /> | <img src="./docs/screenshots/2026-12-16/mobile-es-dark-hero.jpg" width="260" alt="Spanish mobile hero in the dark theme with the menu button and the profile card below the headline" /> |
 
 ## Current professional status
 
 Christopher holds three simultaneous, active roles, each modeled explicitly in the data layer:
 
 1. **Online English Teacher at IMMERSION** — remote, since March 2026.
-2. **English Teacher, Continuing Education Division at UNET** — San Cristóbal, Venezuela, ongoing.
-3. **Founder & English Instructor at Survival English** — his independent venture, since 2017.
+2. **English Teacher, Continuing Education Division at UNET** — San Cristóbal, Venezuela, since 2022 (adult Level 4).
+3. **Founder & English Instructor at Survival English** — his independent venture, since about 2010 (confirmed by Christopher on 2026-12-11).
 
-All three are marked `current: true` with a manually controlled `displayOrder` (see [`src/data/currentRoles.ts`](src/data/currentRoles.ts)) so Survival English's earlier start date (2017) never causes it to sort above IMMERSION's — order is deliberate, not date-derived.
+All three are marked `current: true` with a manually controlled `displayOrder` (see [`src/data/currentRoles.ts`](src/data/currentRoles.ts)) so Survival English's earlier start date (2010) never causes it to sort above IMMERSION's — order is deliberate, not date-derived.
 
-## Real product tour
+## Release visuals and product tour
 
-The visuals below are generated from the real application with public portfolio content. The animated tour cycles through the English desktop hero, current teaching roles and Spanish mobile experience; readers who prefer reduced motion receive the static desktop capture.
+These visuals are generated by `npm run capture:visuals` from the real application with public portfolio content; they also feed the social card. The current set was generated on 2026-12-12 with release 1.3.0, before the 1.4.0 sections were added, so the hero matches the live site and the newer sections appear only in the screenshots above. The animated tour cycles through the English desktop hero, current teaching roles and Spanish mobile experience; readers who prefer reduced motion receive the static desktop capture.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./public/images/portfolio-desktop.jpg" />
   <img src="./public/images/portfolio-tour.svg" width="100%" alt="Three-scene tour of Christopher Rodríguez's real bilingual portfolio: English desktop hero, current teaching roles and Spanish mobile layout" />
 </picture>
 
-| Desktop interface                                                                                                                     | Spanish mobile interface                                                                                                              |
-| ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| <img src="./public/images/portfolio-desktop.jpg" alt="Christopher Rodríguez portfolio English desktop hero in the dark teal theme" /> | <img src="./public/images/portfolio-mobile.jpg" alt="Christopher Rodríguez portfolio Spanish mobile hero with responsive controls" /> |
+| Desktop interface                                                                                                                                             | Spanish mobile interface                                                                                                              |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| <img src="./public/images/portfolio-desktop.jpg" alt="Christopher Rodríguez portfolio English desktop hero with the photographic Liberty classroom design" /> | <img src="./public/images/portfolio-mobile.jpg" alt="Christopher Rodríguez portfolio Spanish mobile hero with responsive controls" /> |
 
 [Open the current-teaching capture](./public/images/portfolio-current-teaching.jpg) · [Open the 1280 × 640 social card](./public/images/christopher-portfolio-social-preview.png)
 
 ## Features
 
-- **Portfolio in one page**: hero, about, currently-teaching (3 active roles), professional ecosystem diagram, experience timeline (current vs. previous), international experience, Survival English deep-dive, services, teaching philosophy, stats, contact.
-- **Bilingual (EN/ES)**: every user-facing string has an English and Spanish version. Language is auto-detected from the browser on first visit, persisted in `localStorage`, and switches instantly with no page reload. Screen readers are notified of language changes via an `aria-live` region.
-- **Light/dark theme + accent color picker**: light/dark respects `prefers-color-scheme` on first visit. Independently, an accent color picker (teal default / golden / blue) in the header lets visitors swap the whole site's accent palette; both preferences persist in `localStorage`. See `src/hooks/useTheme.ts` and `src/hooks/useColorTheme.ts`.
+- **Portfolio in one page** (order as rendered in [`src/App.tsx`](src/App.tsx)): photographic hero → program finder and "start learning" steps → trust strip of institutions → about → currently teaching (3 active roles) → who the lessons are for → six-step method with the CEFR A1–C2 ladder → motto band → selected work → books on Amazon → professional ecosystem → experience timeline → international experience → credentials → Survival English → services → teaching philosophy → stats → FAQ → contact.
+- **Program finder**: three learning goals (everyday conversation, work and business, travel) each point to one of four bootcamps (Conversational, Executive Voice, English for Baristas, Business English). Every program card and the finder open WhatsApp with a prefilled message that the visitor still sends themselves. Program details live in [`src/data/programs.ts`](src/data/programs.ts).
+- **Bilingual (EN/ES)**: every user-facing string has an English and Spanish version. A `?lang=es` URL parameter wins, then the stored choice in `localStorage`, then the browser language; English stays the default. The address bar follows the active language without a reload, and the canonical link, `og:url` and `hreflang` alternates point at the matching URL. Screen readers are notified of language changes via an `aria-live` region.
+- **Light/dark theme + accent color picker**: light/dark respects `prefers-color-scheme` on first visit. Independently, an accent color picker (Liberty navy default / golden / blue) in the header lets visitors swap the whole site's accent palette; both preferences persist in `localStorage`. See `src/hooks/useTheme.ts` and `src/hooks/useColorTheme.ts`.
 - **Country flags**: small inline SVG flags (`src/components/icons/FlagIcons.tsx`) mark each role/timeline entry's country and the International Experience cards. Rendered as SVG rather than Unicode flag emoji because Windows (Segoe UI Emoji) shows flag emoji as plain two-letter codes instead of flags.
 - **Content integrity system**: every claim carries a `verification` / `sourceStatus` tag (`userConfirmed`, `cvReported`, `institutionWebsite`, `verificationRecommended`). The `SHOW_UNVERIFIED_METRICS` flag in [`src/data/metrics.ts`](src/data/metrics.ts) keeps any future unverified statistic out of the headline stat counters without deleting the underlying data.
 - **IMMERSION safety guardrails**: the school's public institutional description is rendered in a clearly labeled, collapsible "About IMMERSION" block with a mandatory attribution note directly beneath it (not hidden in a tooltip), making clear it describes the school's general offering, not Christopher's personal duties.
@@ -56,6 +68,7 @@ The visuals below are generated from the real application with public portfolio 
 - [Vite](https://vite.dev/) (build tool and dev server)
 - [Tailwind CSS 4](https://tailwindcss.com/) + a small custom design-system layer in [`src/styles/globals.css`](src/styles/globals.css) (CSS variables for theming)
 - [Framer Motion](https://motion.dev/) for entrance animations (disabled automatically under reduced motion via `MotionConfig reducedMotion="user"`)
+- [Fontsource](https://fontsource.org/) variable fonts (Fraunces for headings, Inter for text), served from the site itself with their licenses in [`src/assets/fonts/`](src/assets/fonts/), so no third-party font requests
 - [Lucide React](https://lucide.dev/) for icons
 - [ESLint](https://eslint.org/) + [Prettier](https://prettier.io/) for linting/formatting
 
@@ -87,21 +100,30 @@ The dev server runs at `http://localhost:5173`.
 
 ```
 src/
-  components/     UI components (Hero, AboutSection, CurrentTeachingSection,
-                  CurrentRoleCard, ProfessionalEcosystem, ExperienceTimeline,
-                  ExperienceDetails, InternationalExperience,
-                  SurvivalEnglishSection, ServicesSection, TeachingPhilosophy,
-                  StatsSection, ContactSection, Header, Footer, ...)
+  components/     UI components (Header, Hero, HeroVisual, StartLearningSection,
+                  ProgramFinder, TrustStrip, AboutSection, CurrentTeachingSection,
+                  CurrentRoleCard, AudienceSection, MethodSection, MottoMarquee,
+                  PortfolioSection, BooksSection, ProfessionalEcosystem,
+                  ExperienceTimeline, InternationalExperience,
+                  CredentialsSection, SurvivalEnglishSection, ServicesSection,
+                  TeachingPhilosophy, StatsSection, FaqSection, ContactSection,
+                  PhotoBand, Reveal, StructuredData, Footer, icons/, ...)
   context/        AppContext (language + theme, shared via React context)
   data/           Content & types: profile, currentRoles, experience,
-                  services, institutions, metrics, publications, seo,
+                  programs, linkedinProfile, portfolio, books, services,
+                  institutions, metrics, publications, editorialImages, seo,
                   translations, types
-  hooks/          useLanguage, useTheme, useReducedMotion
+  hooks/          useLanguage, useTheme, useColorTheme, useReducedMotion
+  assets/         Self-hosted fonts with licenses, Survival English logo
   styles/         globals.css (design tokens, pulse animation, print styles)
 public/
   icons/          Favicon
-  images/         Real product captures, accessible tour and social preview
+  images/         Release captures, accessible tour, social preview and
+                  editorial/ photographs (900 and 1600 px WebP)
   site.webmanifest, robots.txt, sitemap.xml
+docs/
+  redesign/       Before/after captures of each redesign round
+  screenshots/    Dated captures of the live site used in this README
 scripts/
   verify-public-metadata.mjs
 tools/visuals/
@@ -116,6 +138,10 @@ All editable content lives under `src/data/`, with **no JSX changes required** f
 - **Current roles** (IMMERSION, UNET, Survival English): [`src/data/currentRoles.ts`](src/data/currentRoles.ts).
 - **Previous experience**: [`src/data/experience.ts`](src/data/experience.ts).
 - **IMMERSION institutional context & attribution note, external links (IMMERSION website, Survival English YouTube channel)**: [`src/data/institutions.ts`](src/data/institutions.ts).
+- **Programs and the program finder** (four bootcamps, levels, format, focus areas, WhatsApp messages): [`src/data/programs.ts`](src/data/programs.ts) — update `programsLastReviewed` when Christopher changes a program.
+- **Audiences, six-step method, CEFR levels, credentials, languages and FAQ**: [`src/data/linkedinProfile.ts`](src/data/linkedinProfile.ts) — sourced from his LinkedIn profile and posts; update `linkedinLastReviewed` after each review.
+- **Selected work**: [`src/data/portfolio.ts`](src/data/portfolio.ts). **Books on Amazon**: [`src/data/books.ts`](src/data/books.ts).
+- **Editorial photographs** (alt text in both languages, 900 and 1600 px sources): [`src/data/editorialImages.ts`](src/data/editorialImages.ts).
 - **Services**: [`src/data/services.ts`](src/data/services.ts).
 - **Stats / metrics**: [`src/data/metrics.ts`](src/data/metrics.ts) — toggle `SHOW_UNVERIFIED_METRICS` once a `verificationRecommended` figure is confirmed.
 - **Publications**: [`src/data/publications.ts`](src/data/publications.ts).
@@ -128,6 +154,7 @@ All editable content lives under `src/data/`, with **no JSX changes required** f
 - `public/images/christopher-portfolio-social-preview.png` is the 1280 × 640 Open Graph/Twitter image. It is generated from the real interface and kept below 1 MB.
 - `public/images/portfolio-desktop.jpg`, `portfolio-mobile.jpg` and `portfolio-current-teaching.jpg` are public-content captures. They contain no accounts, private browser state or unpublished client information.
 - `public/images/portfolio-tour.svg` embeds the reviewed captures and stops cycling under `prefers-reduced-motion`.
+- `docs/screenshots/<date>/` holds dated captures of the live site for this README. They show only public content and are not served by the site.
 - Run `npm run capture:visuals` after a material visual release, inspect every output and then run `npm test`. The capture workflow is documented in [`tools/visuals/README.md`](tools/visuals/README.md).
 - Survival English's official social profiles — [YouTube](https://www.youtube.com/@Inglesdesupervivencia/featured), [TikTok](https://www.tiktok.com/@inglesdesupervivencia), [Instagram](https://www.instagram.com/inglesdesupervivencia/) — are set as an array in `institutionLinks["survival-english"]` in `src/data/institutions.ts`. That single array feeds the Survival English card's expanded view, the dedicated Survival English section (primary CTA + "Follow" icon row), the footer icons, and the Person JSON-LD `sameAs`. Add further real profiles the same way once provided; each entry needs a matching icon in `src/components/icons/BrandIcons.tsx` if lucide-react doesn't already export one (it dropped most brand/logo glyphs, so YouTube, TikTok and Instagram are hand-inlined there).
 
@@ -155,7 +182,7 @@ The production site is deployed at:
 https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/
 ```
 
-[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) builds and deploys automatically on every push to `main` (installs with `npm ci`, runs lint, type-check, metadata/asset tests and the production build, then uploads `dist/` as a Pages artifact and deploys it), using the official `actions/configure-pages`, `actions/upload-pages-artifact` and `actions/deploy-pages` actions with minimal permissions.
+[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) builds and deploys automatically on every push to `main` (installs with `npm ci`, runs lint, type-check, metadata/asset tests and the production build, then uploads `dist/` as a Pages artifact and deploys it), using the official `actions/configure-pages`, `actions/upload-pages-artifact` and `actions/deploy-pages` actions with minimal permissions. [`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs the same lint, type-check, test and build steps on every pull request, so a change is checked before it reaches `main`. The 1.4.0 deployment ran on 2026-12-13.
 
 ### GitHub Pages base path
 
