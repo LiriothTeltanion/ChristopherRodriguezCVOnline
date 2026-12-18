@@ -10,7 +10,7 @@
     "preview": "vite preview",
     "lint": "eslint .",
     "typecheck": "tsc -b --pretty false",
-    "test": "node scripts/verify-public-metadata.mjs",
+    "test": "node scripts/verify-public-metadata.mjs && node --test \"tests/*.test.mjs\"",
     "capture:visuals": "node tools/visuals/capture-portfolio.mjs",
     "format": "prettier --write ."
   },

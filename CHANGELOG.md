@@ -2,6 +2,12 @@
 
 All notable changes to the public portfolio are recorded here.
 
+## Unreleased
+
+### Added
+
+- English/Spanish content parity tests (`tests/content-parity.test.mjs`): matching UI translation keys, no empty localized fields, unique record ids and the unverified-metric rule. They run with Node's built-in test runner as part of `npm test`, with no new dependencies.
+
 ## 1.4.0 — 2026-12-13
 
 - Added audience, teaching method, credentials, selected work, books and FAQ sections in English and Spanish.
