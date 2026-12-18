@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/christopherrodriguezcvonline-banner.svg">
+    <img src="./assets/readme/christopherrodriguezcvonline-banner-animated.svg" width="100%" alt="Christopher Rodríguez — Helping learners communicate with confidence">
+  </picture>
+</p>
+
 # Christopher Rodríguez — Portfolio & Online CV
 
 Bilingual (English/Spanish) professional portfolio for **Christopher Rodríguez** (Jack Christopher Rodríguez Belandria), an English educator, ESL specialist, curriculum designer and published author. Built as a fully static single-page application with React, TypeScript and Vite.
