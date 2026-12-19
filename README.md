@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/christopherrodriguezcvonline-banner.svg">
-    <img src="./assets/readme/christopherrodriguezcvonline-banner-animated.svg" width="100%" alt="Christopher Rodríguez — Helping learners communicate with confidence">
+    <img src="./assets/readme/christopherrodriguezcvonline-banner-animated.svg" width="100%" alt="Christopher Rodríguez banner: English and Spanish speech bubbles with a teacher's red underline and a gold star, for a bilingual English educator portfolio">
   </picture>
 </p>
 
