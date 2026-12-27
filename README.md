@@ -36,6 +36,17 @@ Version 1.4.0 (released 2026-12-13) opens with a full-width photograph and a thr
 | **Checks** | 12 automated tests, a public metadata check, type checking and a production build before each deployment. |
 | **Limits** | The site has no backend. Two figures from the CV still need confirmation and are [listed below](#facts-still-requiring-confirmation). |
 
+## See it in action
+
+<a href="https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/media/site-demo-still.jpg">
+    <img src="docs/media/site-demo.gif" width="100%" alt="Eleven-second tour of the site: color themes, dark mode, the program finder, the programs and the switch to Spanish">
+  </picture>
+</a>
+
+Recorded on the live site on 27 December 2026.
+
 ## Screenshots
 
 Taken from the live GitHub Pages site on 2026-12-16 (version 1.4.0) in a cloud Chromium browser: desktop at 1280 px wide, mobile at 500 px wide, with the browser scrollbars cropped. The files live in [`docs/screenshots/2026-12-16/`](docs/screenshots/2026-12-16/).
