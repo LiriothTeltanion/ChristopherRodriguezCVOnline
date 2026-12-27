@@ -13,8 +13,17 @@ Bilingual (English/Spanish) professional portfolio for **Christopher Rodríguez*
 
 Version 1.4.0 (released 2026-12-13) opens with a full-width photograph and a three-goal program finder, presents **four online bootcamps**, and adds sections for who the lessons are for, the six-step teaching method, credentials, selected work, books and frequently asked questions. English and Spanish each have their own shareable URL: the bare URL is English and [`?lang=es`](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/?lang=es) is Spanish.
 
-[![CI](https://github.com/LiriothTeltanion/ChristopherRodriguezCVOnline/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/LiriothTeltanion/ChristopherRodriguezCVOnline/actions/workflows/deploy.yml)
-[![Live](https://img.shields.io/badge/live-open-0e7490)](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/)
+[![CI](https://img.shields.io/github/actions/workflow/status/LiriothTeltanion/ChristopherRodriguezCVOnline/deploy.yml?branch=main&label=CI&logo=githubactions&logoColor=white)](https://github.com/LiriothTeltanion/ChristopherRodriguezCVOnline/actions/workflows/deploy.yml)
+[![Live](https://img.shields.io/badge/live-open%20the%20site-0e7490?logo=googlechrome&logoColor=white)](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/)
+[![Version](https://img.shields.io/github/package-json/v/LiriothTeltanion/ChristopherRodriguezCVOnline?label=version&logo=npm&color=2563eb)](package.json)
+[![Repository size](https://img.shields.io/github/repo-size/LiriothTeltanion/ChristopherRodriguezCVOnline?label=repo%20size&logo=github&color=7c3aed)](https://github.com/LiriothTeltanion/ChristopherRodriguezCVOnline)
+[![Last commit](https://img.shields.io/github/last-commit/LiriothTeltanion/ChristopherRodriguezCVOnline?logo=git&logoColor=white&color=ea580c)](https://github.com/LiriothTeltanion/ChristopherRodriguezCVOnline/commits/main)
+
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0891B2?logo=tailwindcss&logoColor=white)
+![Languages](https://img.shields.io/badge/languages-EN%20%C2%B7%20ES-be185d?logo=googletranslate&logoColor=white)
 
 ## Client project at a glance
 
