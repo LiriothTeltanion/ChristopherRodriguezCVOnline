@@ -13,6 +13,18 @@ Bilingual (English/Spanish) professional portfolio for **Christopher Rodríguez*
 
 Version 1.4.0 (released 2026-12-13) opens with a full-width photograph and a three-goal program finder, presents **four online bootcamps**, and adds sections for who the lessons are for, the six-step teaching method, credentials, selected work, books and frequently asked questions. English and Spanish each have their own shareable URL: the bare URL is English and [`?lang=es`](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/?lang=es) is Spanish.
 
+[![CI](https://img.shields.io/github/actions/workflow/status/LiriothTeltanion/ChristopherRodriguezCVOnline/deploy.yml?branch=main&label=CI&logo=githubactions&logoColor=white)](https://github.com/LiriothTeltanion/ChristopherRodriguezCVOnline/actions/workflows/deploy.yml)
+[![Live](https://img.shields.io/badge/live-open%20the%20site-0e7490?logo=googlechrome&logoColor=white)](https://liriothteltanion.github.io/ChristopherRodriguezCVOnline/)
+[![Version](https://img.shields.io/github/package-json/v/LiriothTeltanion/ChristopherRodriguezCVOnline?label=version&logo=npm&color=2563eb)](package.json)
+[![Repository size](https://img.shields.io/github/repo-size/LiriothTeltanion/ChristopherRodriguezCVOnline?label=repo%20size&logo=github&color=7c3aed)](https://github.com/LiriothTeltanion/ChristopherRodriguezCVOnline)
+[![Last commit](https://img.shields.io/github/last-commit/LiriothTeltanion/ChristopherRodriguezCVOnline?logo=git&logoColor=white&color=ea580c)](https://github.com/LiriothTeltanion/ChristopherRodriguezCVOnline/commits/main)
+
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0891B2?logo=tailwindcss&logoColor=white)
+![Languages](https://img.shields.io/badge/languages-EN%20%C2%B7%20ES-be185d?logo=googletranslate&logoColor=white)
+
 ## Client project at a glance
 
 |                       |                                                                                                                                                                                                                                                                   |
@@ -21,6 +33,8 @@ Version 1.4.0 (released 2026-12-13) opens with a full-width photograph and a thr
 | **What I delivered**  | Design and build of a bilingual single-page portfolio with a goal-based program finder, light/dark themes, an accent-colour picker, keyboard and screen-reader support, a claim-verification layer for every figure, per-language URLs and GitHub Pages delivery. |
 | **Built with**        | React 19, TypeScript, Vite, Tailwind CSS 4, Framer Motion, self-hosted Fraunces and Inter fonts, ESLint and Prettier.                                                                                                                                             |
 | **Content ownership** | Biography, roles, programs and books belong to Christopher Rodríguez; the site code is my work. Editorial photographs are AI-generated scenes of places and objects and show no real person.                                                                      |
+| **Checks** | 12 automated tests, a public metadata check, type checking and a production build before each deployment. |
+| **Limits** | The site has no backend. Two figures from the CV still need confirmation and are [listed below](#facts-still-requiring-confirmation). |
 
 ## Screenshots
 
@@ -180,6 +194,12 @@ These are flagged with `verificationRecommended` in the data and are displayed w
 - `aria-current`, `aria-expanded`, `aria-controls` used where state needs to be conveyed to assistive tech.
 - The active-status indicator pairs a pulsing dot with visible text (`Currently Active` / `Actualmente Activo`) — color and animation are never the only signal.
 - Respects `prefers-reduced-motion` (Framer Motion via `MotionConfig reducedMotion="user"`, plus a CSS-level fallback for the status pulse).
+
+## What I learned
+
+- A translated page needs its own address. The canonical link, the social URL and the language alternates change together with the text.
+- Each claim carries its source, so an unconfirmed number can stay in the data without becoming a headline.
+- Windows shows flag emoji as two letters, so the flags are small SVG files.
 
 ## Deployment (GitHub Pages)
 
